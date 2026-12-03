@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">أسعار الذهب اليوم</string>
+    <string name="widget_name">سعر الذهب</string>
+    <string name="widget_description">سعر جرام الذهب في دولتك على الشاشة الرئيسية</string>
+    <string name="widget_open">افتح التطبيق</string>
 </resources>

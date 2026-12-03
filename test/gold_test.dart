@@ -4,11 +4,15 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:gold_prices/core/format.dart';
 import 'package:gold_prices/core/gold_math.dart';
 import 'package:gold_prices/data/countries.dart';
+import 'package:gold_prices/l10n/strings.dart';
+import 'package:gold_prices/services/store_prompts.dart';
+import 'package:gold_prices/services/widget_sync.dart';
 import 'package:gold_prices/services/price_service.dart';
 import 'package:gold_prices/state/alerts.dart';
 import 'package:gold_prices/state/prices.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Quote quote({double xau = 3110.35, double? xag = 31.1035, Map<String, double>? fx, DateTime? fxAt}) => Quote(
@@ -246,6 +250,102 @@ void main() {
       expect(parseNum(''), isNull);
       expect(percent(1.234), '+1.23%');
       expect(percent(-0.5), '−0.50%');
+    });
+  });
+
+  group('1.1', () {
+    tearDown(() => Lang.code = 'ar');
+
+    test('zakat nisab basis: pure 85 g vs 85 g of 21K (Dar al-Ifta)', () {
+      expect(nisabPureGrams(), 85);
+      expect(nisabPureGrams(basis21: true), closeTo(74.375, 1e-9));
+      // 85 g of 21K exactly reaches the 21K basis but not the pure one
+      final a = zakat(gramsByKarat: {21: 85}, price24PerGram: 100, basis21: true);
+      expect(a.reachesNisab, isTrue);
+      expect(a.due, closeTo(74.375 * 100 * .025, 1e-9));
+      final b = zakat(gramsByKarat: {21: 85}, price24PerGram: 100);
+      expect(b.reachesNisab, isFalse);
+      expect(b.missingGrams, closeTo(85 - 74.375, 1e-9));
+    });
+
+    test('english labels, units and countries', () async {
+      SharedPreferences.setMockInitialValues({'lang': 'en'});
+      final prefs = await SharedPreferences.getInstance();
+      final p = PriceController(prefs, PriceService(prefs, client: api()), defaultCountry: 'EG');
+      expect(p.lang, 'en');
+      await p.refresh();
+      expect(p.rows.first.label, '24K');
+      expect(p.rows.map((r) => r.label), contains('Gold pound'));
+      expect(countryByCode('SA').label, 'Saudi Arabia');
+      expect(moneyIn(1234.5, countryByCode('SA')), '1,234.50 SAR');
+      expect(grams(12), '12 g');
+      await p.setLang('ar');
+      expect(p.rows.first.label, 'عيار 24');
+      expect(moneyIn(1234.5, countryByCode('SA')), '1,234.50 ريال');
+      expect(prefs.getString('lang'), 'ar');
+      p.dispose();
+    });
+
+    test('all keys exist in both languages', () {
+      for (final k in ['karat_n', 'zakat_due', 'daily_title', 'widget_tip', 'basis_21', 'd_body', 'n_body', 'update_ready']) {
+        Lang.code = 'en';
+        final en = Lang.t(k);
+        Lang.code = 'ar';
+        final ar = Lang.t(k);
+        expect(en, isNot(ar), reason: k);
+        expect(en, isNot(k), reason: k);
+      }
+    });
+
+    test('widget snapshot from quote and cached history; widget data', () async {
+      await initializeDateFormatting('ar');
+      await initializeDateFormatting('en');
+      SharedPreferences.setMockInitialValues({
+        'country': 'SA',
+        'history_v1': jsonEncode({
+          'rows': [
+            {'day': '2026-01-01', 'usdGram': 99.0, 'fx': {}},
+            {'day': '2026-01-02', 'usdGram': 100.0, 'fx': {}},
+          ]
+        }),
+      });
+      final prefs = await SharedPreferences.getInstance();
+      final s = Snapshot.from(prefs, quote(xau: 101 * troyOunceGrams))!;
+      expect(s.country.code, 'SA');
+      expect(s.g24, closeTo(378.75, 1e-9));
+      expect(s.g21, closeTo(378.75 * .875, 1e-9));
+      expect(s.change, closeTo(1, 1e-9)); // 101 vs 100 USD/g, both at the SAR peg
+      final d = WidgetSync.data(s);
+      expect(d['w_country'], '🇸🇦 السعودية');
+      expect(d['w_v2'], '378.75 ريال');
+      expect(d['w_change'], '+1.00%');
+      expect(d['w_dir'], 'up');
+      Lang.code = 'en';
+      expect(WidgetSync.data(s)['w_l1'], '21K');
+      expect(WidgetSync.data(s)['w_v1'], '331.41 SAR');
+    });
+
+    test('daily summary is due once a day after the hour', () async {
+      SharedPreferences.setMockInitialValues({'daily_on': true, 'daily_hour': 9});
+      final prefs = await SharedPreferences.getInstance();
+      final d = DailySettings(prefs);
+      expect(d.due(DateTime(2026, 1, 1, 8, 59)), isFalse);
+      expect(d.due(DateTime(2026, 1, 1, 9, 5)), isTrue);
+      await d.markSent(DateTime(2026, 1, 1, 9, 5));
+      expect(d.due(DateTime(2026, 1, 1, 22)), isFalse);
+      expect(d.due(DateTime(2026, 1, 2, 9)), isTrue);
+      await prefs.setBool('daily_on', false);
+      expect(d.due(DateTime(2026, 1, 3, 12)), isFalse);
+    });
+
+    test('review prompt rules', () {
+      final now = DateTime(2026, 6, 1);
+      final first = now.subtract(const Duration(days: 5));
+      expect(StorePrompts.reviewAllowed(launches: 2, first: first, now: now), isFalse);
+      expect(StorePrompts.reviewAllowed(launches: 3, first: now.subtract(const Duration(days: 1)), now: now), isFalse);
+      expect(StorePrompts.reviewAllowed(launches: 3, first: first, now: now), isTrue);
+      expect(StorePrompts.reviewAllowed(launches: 9, first: first, last: now.subtract(const Duration(days: 30)), now: now), isFalse);
+      expect(StorePrompts.reviewAllowed(launches: 9, first: first, last: now.subtract(const Duration(days: 61)), now: now), isTrue);
     });
   });
 }

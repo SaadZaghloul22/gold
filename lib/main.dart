@@ -10,6 +10,7 @@ import 'app.dart';
 import 'data/countries.dart';
 import 'services/alert_service.dart';
 import 'services/price_service.dart';
+import 'services/store_prompts.dart';
 import 'state/alerts.dart';
 import 'state/prices.dart';
 
@@ -22,13 +23,18 @@ String guessCountry() {
   return 'SA';
 }
 
+/// Arabic for Arabic phones, English otherwise.
+String guessLang() => PlatformDispatcher.instance.locale.languageCode == 'ar' ? 'ar' : 'en';
+
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await initializeDateFormatting('ar');
+  await initializeDateFormatting('en');
   SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
   SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   final prefs = await SharedPreferences.getInstance();
-  final prices = PriceController(prefs, PriceService(prefs), defaultCountry: guessCountry());
+  final prices = PriceController(prefs, PriceService(prefs), defaultCountry: guessCountry(), defaultLang: guessLang());
+  await StorePrompts.init(prefs);
   final alerts = AlertController(prefs);
 
   runApp(

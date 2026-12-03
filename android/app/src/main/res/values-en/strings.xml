@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gold Prices Today</string>
+    <string name="widget_name">Gold price</string>
+    <string name="widget_description">The gold gram price in your country on your home screen</string>
+    <string name="widget_open">Open the app</string>
+</resources>

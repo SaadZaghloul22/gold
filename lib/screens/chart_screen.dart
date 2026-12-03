@@ -7,6 +7,7 @@ import 'package:provider/provider.dart';
 import '../core/format.dart';
 import '../core/gold_math.dart';
 import '../core/theme.dart';
+import '../l10n/strings.dart';
 import '../state/prices.dart';
 import '../widgets/common.dart';
 
@@ -36,7 +37,7 @@ class _ChartScreenState extends State<ChartScreen> {
     final shown = touched != null && touched! < data.length ? data[touched!] : (hasData ? data.last : null);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('حركة سعر الذهب')),
+      appBar: AppBar(title: Text(context.t('chart_title'))),
       body: RefreshIndicator(
         onRefresh: () => p.loadHistory(force: true),
         child: ListView(
@@ -46,11 +47,11 @@ class _ChartScreenState extends State<ChartScreen> {
             const Align(alignment: AlignmentDirectional.centerStart, child: CountryButton()),
             const SizedBox(height: 12),
             SegmentedButton<int>(
-              segments: const [
-                ButtonSegment(value: 7, label: Text('أسبوع')),
-                ButtonSegment(value: 30, label: Text('شهر')),
-                ButtonSegment(value: 90, label: Text('3 شهور')),
-                ButtonSegment(value: 365, label: Text('سنة')),
+              segments: [
+                ButtonSegment(value: 7, label: Text(context.t('week'))),
+                ButtonSegment(value: 30, label: Text(context.t('month'))),
+                ButtonSegment(value: 90, label: Text(context.t('months3'))),
+                ButtonSegment(value: 365, label: Text(context.t('year'))),
               ],
               selected: {days},
               showSelectedIcon: false,
@@ -67,15 +68,15 @@ class _ChartScreenState extends State<ChartScreen> {
                 padding: const EdgeInsets.fromLTRB(14, 14, 14, 10),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   if (shown != null) ...[
-                    Text(DateFormat('EEEE d MMMM yyyy', 'ar').format(shown.key),
+                    Text(DateFormat('EEEE d MMMM yyyy', Lang.code).format(shown.key),
                         style: TextStyle(fontSize: 12, color: scheme.onSurface.withValues(alpha: .6))),
                     Row(children: [
-                      Text('${money(shown.value, c.decimals)} ${c.unit}',
+                      Text('${money(shown.value, c.decimals)} ${c.unitText}',
                           style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
                       const SizedBox(width: 8),
                       if (hasData) ChangeBadge(percentChange(first, shown.value)),
                     ]),
-                    Text('جرام عيار $karat', style: TextStyle(fontSize: 12, color: scheme.onSurface.withValues(alpha: .6))),
+                    Text(context.t('gram_karat', {'k': '$karat'}), style: TextStyle(fontSize: 12, color: scheme.onSurface.withValues(alpha: .6))),
                   ],
                   const SizedBox(height: 10),
                   SizedBox(
@@ -83,8 +84,8 @@ class _ChartScreenState extends State<ChartScreen> {
                     child: !hasData
                         ? Center(
                             child: p.history.isEmpty
-                                ? const Text('جارٍ تحميل السجل…')
-                                : const Text('لا توجد بيانات كافية لهذه الفترة'),
+                                ? Text(context.t('loading_history'))
+                                : Text(context.t('no_data')),
                           )
                         : LayoutBuilder(builder: (context, box) {
                             void hit(Offset o) {
@@ -114,9 +115,9 @@ class _ChartScreenState extends State<ChartScreen> {
                       child: Directionality(
                         textDirection: TextDirection.ltr,
                         child: Row(children: [
-                          Text(DateFormat('d MMM', 'ar').format(data.first.key), style: const TextStyle(fontSize: 11)),
+                          Text(DateFormat('d MMM', Lang.code).format(data.first.key), style: const TextStyle(fontSize: 11)),
                           const Spacer(),
-                          Text(DateFormat('d MMM', 'ar').format(data.last.key), style: const TextStyle(fontSize: 11)),
+                          Text(DateFormat('d MMM', Lang.code).format(data.last.key), style: const TextStyle(fontSize: 11)),
                         ]),
                       ),
                     ),
@@ -126,17 +127,17 @@ class _ChartScreenState extends State<ChartScreen> {
             if (hasData) ...[
               const SizedBox(height: 12),
               Row(children: [
-                _Stat('أعلى سعر', money(hi, c.decimals), GoldColors.up),
+                _Stat(context.t('high'), money(hi, c.decimals), GoldColors.up),
                 const SizedBox(width: 8),
-                _Stat('أدنى سعر', money(lo, c.decimals), GoldColors.down),
+                _Stat(context.t('low'), money(lo, c.decimals), GoldColors.down),
                 const SizedBox(width: 8),
-                _Stat('التغير', percent(percentChange(first, last)), last >= first ? GoldColors.up : GoldColors.down,
+                _Stat(context.t('change'), percent(percentChange(first, last)), last >= first ? GoldColors.up : GoldColors.down,
                     ltr: true),
               ]),
             ],
             const SizedBox(height: 14),
             Text(
-              'السجل اليومي بسعر الإغلاق، وآخر نقطة هي السعر الحالي. اسحب إصبعك على الرسم لرؤية سعر أي يوم.',
+              context.t('chart_note'),
               style: TextStyle(fontSize: 12, height: 1.6, color: scheme.onSurface.withValues(alpha: .6)),
             ),
           ],

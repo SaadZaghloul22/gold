@@ -5,6 +5,8 @@ import 'package:share_plus/share_plus.dart';
 
 import '../core/format.dart';
 import '../core/theme.dart';
+import '../l10n/strings.dart';
+import '../services/store_prompts.dart';
 import '../state/prices.dart';
 import '../widgets/common.dart';
 import 'about_screen.dart';
@@ -20,27 +22,39 @@ class PricesScreen extends StatelessWidget {
     final rows = p.rows;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('أسعار الذهب اليوم'),
+        title: Text(context.t('app')),
         actions: [
           IconButton(
-            tooltip: 'مشاركة الأسعار',
+            tooltip: context.t('share_prices'),
             icon: const Icon(Icons.share_outlined),
-            onPressed: rows.isEmpty ? null : () => SharePlus.instance.share(ShareParams(text: shareText(p))),
+            onPressed: rows.isEmpty
+                ? null
+                : () async {
+                    await SharePlus.instance.share(ShareParams(text: shareText(p)));
+                    await StorePrompts.maybeAskReview();
+                  },
           ),
           PopupMenuButton<String>(
             onSelected: (v) {
               if (v == 'about') {
                 Navigator.push(context, MaterialPageRoute(builder: (_) => const AboutScreen()));
+              } else if (v == 'lang') {
+                p.setLang(p.lang == 'ar' ? 'en' : 'ar');
               } else {
                 p.setThemeMode(int.parse(v));
               }
             },
             itemBuilder: (_) => [
-              CheckedPopupMenuItem(value: '0', checked: p.themeMode == 0, child: const Text('مظهر النظام')),
-              CheckedPopupMenuItem(value: '1', checked: p.themeMode == 1, child: const Text('فاتح')),
-              CheckedPopupMenuItem(value: '2', checked: p.themeMode == 2, child: const Text('داكن')),
+              CheckedPopupMenuItem(value: '0', checked: p.themeMode == 0, child: Text(Lang.t('theme_system'))),
+              CheckedPopupMenuItem(value: '1', checked: p.themeMode == 1, child: Text(Lang.t('theme_light'))),
+              CheckedPopupMenuItem(value: '2', checked: p.themeMode == 2, child: Text(Lang.t('theme_dark'))),
               const PopupMenuDivider(),
-              const PopupMenuItem(value: 'about', child: Text('عن التطبيق ومصادر الأسعار')),
+              PopupMenuItem(
+                key: const Key('lang-item'),
+                value: 'lang',
+                child: Row(children: [const Icon(Icons.translate, size: 20), const SizedBox(width: 10), Text(Lang.t('language'))]),
+              ),
+              PopupMenuItem(value: 'about', child: Text(Lang.t('about_menu'))),
             ],
           ),
         ],
@@ -55,9 +69,9 @@ class PricesScreen extends StatelessWidget {
             const SizedBox(height: 12),
             if (p.error != null) _Banner(p.error!),
             if (p.quote != null && p.rate == null)
-              const _Banner('سعر صرف هذه العملة غير متاح الآن. اسحب للتحديث بعد الاتصال بالإنترنت.'),
+              _Banner(context.t('no_rate')),
             _Hero(p: p),
-            const SectionTitle('سعر الجرام حسب العيار'),
+            SectionTitle(context.t('by_karat')),
             if (rows.isEmpty)
               for (var i = 0; i < 5; i++)
                 const Padding(padding: EdgeInsets.only(bottom: 10), child: Skeleton(height: 56, radius: 16))
@@ -66,18 +80,20 @@ class PricesScreen extends StatelessWidget {
                 child: Column(children: [
                   for (var i = 0; i < rows.length; i++) ...[
                     if (i > 0) Divider(height: 1, color: scheme.outlineVariant),
-                    _Row(rows[i], c.decimals, c.unit, highlight: rows[i].label == 'عيار 21'),
+                    _Row(rows[i], c.decimals, c.unitText, highlight: rows[i].karat == 21),
                   ],
                 ]),
               ),
-            const SectionTitle('الفضة'),
+            SectionTitle(context.t('silver')),
             Card(
               child: Column(children: [
-                _Row(PriceRow('فضة 999', p.silverGram(.999) ?? 0, sub: 'للجرام'), c.decimals == 0 ? 1 : c.decimals, c.unit,
+                _Row(PriceRow(context.t('silver999'), p.silverGram(.999) ?? 0, sub: context.t('per_gram'), karat: 999),
+                    c.decimals == 0 ? 1 : c.decimals, c.unitText,
                     silver: true, missing: p.silverGram(.999) == null),
                 Divider(height: 1, color: scheme.outlineVariant),
-                _Row(PriceRow('فضة 925', p.silverGram(.925) ?? 0, sub: 'استرليني — للجرام'), c.decimals == 0 ? 1 : c.decimals,
-                    c.unit,
+                _Row(PriceRow(context.t('silver925'), p.silverGram(.925) ?? 0, sub: context.t('sterling_per_gram'), karat: 925),
+                    c.decimals == 0 ? 1 : c.decimals,
+                    c.unitText,
                     silver: true, missing: p.silverGram(.925) == null),
               ]),
             ),
@@ -92,15 +108,15 @@ class PricesScreen extends StatelessWidget {
 
   static String shareText(PriceController p) {
     final c = p.country;
-    final b = StringBuffer('أسعار الذهب اليوم في ${c.name} ${c.flag}\n');
-    final d = DateFormat('EEEE d MMMM yyyy', 'ar').format(DateTime.now());
+    final b = StringBuffer('${Lang.t('share_title', {'c': c.label, 'f': c.flag})}\n');
+    final d = DateFormat('EEEE d MMMM yyyy', Lang.code).format(DateTime.now());
     b.writeln(d);
     for (final r in p.rows.take(5)) {
       b.writeln('• ${r.label}: ${moneyIn(r.value, c)}');
     }
     final o = p.ounce;
-    if (o != null) b.writeln('• الأونصة: ${moneyIn(o, c)}');
-    b.writeln('\nمن تطبيق «أسعار الذهب اليوم»');
+    if (o != null) b.writeln('• ${Lang.t('ounce')}: ${moneyIn(o, c)}');
+    b.writeln('\n${Lang.t('share_from')}');
     return b.toString();
   }
 }
@@ -150,7 +166,7 @@ class _Hero extends StatelessWidget {
       ),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
-          const Text('جرام الذهب عيار 24', style: TextStyle(color: ink, fontWeight: FontWeight.w700)),
+          Text(context.t('hero_title'), style: const TextStyle(color: ink, fontWeight: FontWeight.w700)),
           const Spacer(),
           if (ch != null) ChangeBadge(ch, onDark: false),
         ]),
@@ -164,7 +180,7 @@ class _Hero extends StatelessWidget {
             child: Text.rich(
               TextSpan(children: [
                 TextSpan(text: money(g24, c.decimals), style: const TextStyle(fontSize: 40, fontWeight: FontWeight.w800)),
-                TextSpan(text: '  ${c.unit}', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
+                TextSpan(text: '  ${c.unitText}', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
               ]),
               style: const TextStyle(color: ink, height: 1.2),
             ),
@@ -172,20 +188,19 @@ class _Hero extends StatelessWidget {
         const SizedBox(height: 6),
         if (q != null)
           Wrap(spacing: 14, runSpacing: 4, children: [
-            Text('الأونصة عالمياً: \$${money(q.xau, 2)}', style: const TextStyle(color: ink, fontSize: 13)),
-            Text('آخر تحديث: ${timeAgo(q.sourceAt)}', style: const TextStyle(color: ink, fontSize: 13)),
+            Text(context.t('world_ounce', {'v': '\$${money(q.xau, 2)}'}), style: const TextStyle(color: ink, fontSize: 13)),
+            Text(context.t('updated', {'v': timeAgo(q.sourceAt)}), style: const TextStyle(color: ink, fontSize: 13)),
           ]),
         if (ch != null && prev != null)
           Padding(
             padding: const EdgeInsets.only(top: 2),
-            child: Text('التغير مقارنة بإغلاق ${DateFormat('d MMMM', 'ar').format(prev.day)}',
+            child: Text(context.t('change_vs', {'d': DateFormat('d MMMM', Lang.code).format(prev.day)}),
                 style: TextStyle(color: ink.withValues(alpha: .7), fontSize: 12)),
           ),
         if (q != null && q.stale)
-          const Padding(
-            padding: EdgeInsets.only(top: 4),
-            child: Text('السوق العالمي مغلق أو السعر لم يتحدث منذ فترة — يُعرض آخر سعر.',
-                style: TextStyle(color: ink, fontSize: 12, fontWeight: FontWeight.w600)),
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: Text(context.t('stale'), style: const TextStyle(color: ink, fontSize: 12, fontWeight: FontWeight.w600)),
           ),
       ]),
     );
@@ -214,7 +229,7 @@ class _Row extends StatelessWidget {
           alignment: Alignment.center,
           decoration: BoxDecoration(color: dot.withValues(alpha: .16), shape: BoxShape.circle),
           child: Text(
-            RegExp(r'\d+').firstMatch(row.label)?.group(0) ?? '•',
+            row.karat != null ? '${row.karat}' : (RegExp(r'\d+').firstMatch(row.label)?.group(0) ?? '•'),
             style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: silver ? scheme.onSurface : GoldColors.goldDeep),
           ),
         ),

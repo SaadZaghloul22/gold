@@ -1,10 +1,15 @@
+import '../l10n/strings.dart';
+
 /// Countries offered (same set as the maelumatii site), Gulf first.
 class Country {
-  const Country(this.code, this.name, this.flag, this.currency, this.unit, this.decimals, {this.tola = false});
+  const Country(this.code, this.name, this.flag, this.currency, this.unit, this.decimals, {this.tola = false, required this.en});
 
   /// ISO 3166 code, used as the saved choice.
   final String code;
   final String name;
+
+  /// English name.
+  final String en;
   final String flag;
 
   /// ISO 4217 currency code.
@@ -16,50 +21,56 @@ class Country {
 
   /// Markets where gold is also quoted per tola (11.6638 g).
   final bool tola;
+
+  /// Name in the app language.
+  String get label => Lang.ar ? name : en;
+
+  /// Currency shown next to prices: Arabic name, or the ISO code in English.
+  String get unitText => Lang.ar ? unit : currency;
 }
 
 const countries = <Country>[
-  Country('AE', 'الإمارات', '🇦🇪', 'AED', 'درهم', 2, tola: true),
-  Country('SA', 'السعودية', '🇸🇦', 'SAR', 'ريال', 2),
-  Country('KW', 'الكويت', '🇰🇼', 'KWD', 'دينار', 3),
-  Country('QA', 'قطر', '🇶🇦', 'QAR', 'ريال', 2),
-  Country('OM', 'عُمان', '🇴🇲', 'OMR', 'ريال', 3),
-  Country('BH', 'البحرين', '🇧🇭', 'BHD', 'دينار', 3),
-  Country('EG', 'مصر', '🇪🇬', 'EGP', 'جنيه', 0),
-  Country('JO', 'الأردن', '🇯🇴', 'JOD', 'دينار', 3),
-  Country('IQ', 'العراق', '🇮🇶', 'IQD', 'دينار', 0),
-  Country('LB', 'لبنان', '🇱🇧', 'LBP', 'ليرة', 0),
-  Country('YE', 'اليمن', '🇾🇪', 'YER', 'ريال', 0),
-  Country('MA', 'المغرب', '🇲🇦', 'MAD', 'درهم', 2),
-  Country('DZ', 'الجزائر', '🇩🇿', 'DZD', 'دينار', 0),
-  Country('TN', 'تونس', '🇹🇳', 'TND', 'دينار', 2),
-  Country('LY', 'ليبيا', '🇱🇾', 'LYD', 'دينار', 2),
-  Country('TR', 'تركيا', '🇹🇷', 'TRY', 'ليرة', 0),
-  Country('IN', 'الهند', '🇮🇳', 'INR', 'روبية', 0, tola: true),
-  Country('PK', 'باكستان', '🇵🇰', 'PKR', 'روبية', 0, tola: true),
-  Country('BD', 'بنغلاديش', '🇧🇩', 'BDT', 'تاكا', 0, tola: true),
-  Country('NP', 'نيبال', '🇳🇵', 'NPR', 'روبية', 0, tola: true),
-  Country('LK', 'سريلانكا', '🇱🇰', 'LKR', 'روبية', 0),
-  Country('PH', 'الفلبين', '🇵🇭', 'PHP', 'بيسو', 0),
-  Country('MY', 'ماليزيا', '🇲🇾', 'MYR', 'رينغيت', 2),
-  Country('ID', 'إندونيسيا', '🇮🇩', 'IDR', 'روبية', 0),
-  Country('SG', 'سنغافورة', '🇸🇬', 'SGD', 'دولار', 2),
-  Country('TH', 'تايلاند', '🇹🇭', 'THB', 'باهت', 2),
-  Country('VN', 'فيتنام', '🇻🇳', 'VND', 'دونغ', 0),
-  Country('CN', 'الصين', '🇨🇳', 'CNY', 'يوان', 2),
-  Country('JP', 'اليابان', '🇯🇵', 'JPY', 'ين', 0),
-  Country('US', 'أمريكا', '🇺🇸', 'USD', 'دولار', 2),
-  Country('CA', 'كندا', '🇨🇦', 'CAD', 'دولار', 2),
-  Country('MX', 'المكسيك', '🇲🇽', 'MXN', 'بيسو', 2),
-  Country('BR', 'البرازيل', '🇧🇷', 'BRL', 'ريال', 2),
-  Country('GB', 'بريطانيا', '🇬🇧', 'GBP', 'إسترليني', 2),
-  Country('DE', 'ألمانيا (اليورو)', '🇪🇺', 'EUR', 'يورو', 2),
-  Country('CH', 'سويسرا', '🇨🇭', 'CHF', 'فرنك', 2),
-  Country('AU', 'أستراليا', '🇦🇺', 'AUD', 'دولار', 2),
-  Country('ZA', 'جنوب أفريقيا', '🇿🇦', 'ZAR', 'راند', 2),
-  Country('NG', 'نيجيريا', '🇳🇬', 'NGN', 'نايرا', 0),
-  Country('GH', 'غانا', '🇬🇭', 'GHS', 'سيدي', 2),
-  Country('KE', 'كينيا', '🇰🇪', 'KES', 'شلن', 0),
+  Country('AE', 'الإمارات', '🇦🇪', 'AED', 'درهم', 2, tola: true, en: 'UAE'),
+  Country('SA', 'السعودية', '🇸🇦', 'SAR', 'ريال', 2, en: 'Saudi Arabia'),
+  Country('KW', 'الكويت', '🇰🇼', 'KWD', 'دينار', 3, en: 'Kuwait'),
+  Country('QA', 'قطر', '🇶🇦', 'QAR', 'ريال', 2, en: 'Qatar'),
+  Country('OM', 'عُمان', '🇴🇲', 'OMR', 'ريال', 3, en: 'Oman'),
+  Country('BH', 'البحرين', '🇧🇭', 'BHD', 'دينار', 3, en: 'Bahrain'),
+  Country('EG', 'مصر', '🇪🇬', 'EGP', 'جنيه', 0, en: 'Egypt'),
+  Country('JO', 'الأردن', '🇯🇴', 'JOD', 'دينار', 3, en: 'Jordan'),
+  Country('IQ', 'العراق', '🇮🇶', 'IQD', 'دينار', 0, en: 'Iraq'),
+  Country('LB', 'لبنان', '🇱🇧', 'LBP', 'ليرة', 0, en: 'Lebanon'),
+  Country('YE', 'اليمن', '🇾🇪', 'YER', 'ريال', 0, en: 'Yemen'),
+  Country('MA', 'المغرب', '🇲🇦', 'MAD', 'درهم', 2, en: 'Morocco'),
+  Country('DZ', 'الجزائر', '🇩🇿', 'DZD', 'دينار', 0, en: 'Algeria'),
+  Country('TN', 'تونس', '🇹🇳', 'TND', 'دينار', 2, en: 'Tunisia'),
+  Country('LY', 'ليبيا', '🇱🇾', 'LYD', 'دينار', 2, en: 'Libya'),
+  Country('TR', 'تركيا', '🇹🇷', 'TRY', 'ليرة', 0, en: 'Turkey'),
+  Country('IN', 'الهند', '🇮🇳', 'INR', 'روبية', 0, tola: true, en: 'India'),
+  Country('PK', 'باكستان', '🇵🇰', 'PKR', 'روبية', 0, tola: true, en: 'Pakistan'),
+  Country('BD', 'بنغلاديش', '🇧🇩', 'BDT', 'تاكا', 0, tola: true, en: 'Bangladesh'),
+  Country('NP', 'نيبال', '🇳🇵', 'NPR', 'روبية', 0, tola: true, en: 'Nepal'),
+  Country('LK', 'سريلانكا', '🇱🇰', 'LKR', 'روبية', 0, en: 'Sri Lanka'),
+  Country('PH', 'الفلبين', '🇵🇭', 'PHP', 'بيسو', 0, en: 'Philippines'),
+  Country('MY', 'ماليزيا', '🇲🇾', 'MYR', 'رينغيت', 2, en: 'Malaysia'),
+  Country('ID', 'إندونيسيا', '🇮🇩', 'IDR', 'روبية', 0, en: 'Indonesia'),
+  Country('SG', 'سنغافورة', '🇸🇬', 'SGD', 'دولار', 2, en: 'Singapore'),
+  Country('TH', 'تايلاند', '🇹🇭', 'THB', 'باهت', 2, en: 'Thailand'),
+  Country('VN', 'فيتنام', '🇻🇳', 'VND', 'دونغ', 0, en: 'Vietnam'),
+  Country('CN', 'الصين', '🇨🇳', 'CNY', 'يوان', 2, en: 'China'),
+  Country('JP', 'اليابان', '🇯🇵', 'JPY', 'ين', 0, en: 'Japan'),
+  Country('US', 'أمريكا', '🇺🇸', 'USD', 'دولار', 2, en: 'United States'),
+  Country('CA', 'كندا', '🇨🇦', 'CAD', 'دولار', 2, en: 'Canada'),
+  Country('MX', 'المكسيك', '🇲🇽', 'MXN', 'بيسو', 2, en: 'Mexico'),
+  Country('BR', 'البرازيل', '🇧🇷', 'BRL', 'ريال', 2, en: 'Brazil'),
+  Country('GB', 'بريطانيا', '🇬🇧', 'GBP', 'إسترليني', 2, en: 'United Kingdom'),
+  Country('DE', 'ألمانيا (اليورو)', '🇪🇺', 'EUR', 'يورو', 2, en: 'Eurozone (Euro)'),
+  Country('CH', 'سويسرا', '🇨🇭', 'CHF', 'فرنك', 2, en: 'Switzerland'),
+  Country('AU', 'أستراليا', '🇦🇺', 'AUD', 'دولار', 2, en: 'Australia'),
+  Country('ZA', 'جنوب أفريقيا', '🇿🇦', 'ZAR', 'راند', 2, en: 'South Africa'),
+  Country('NG', 'نيجيريا', '🇳🇬', 'NGN', 'نايرا', 0, en: 'Nigeria'),
+  Country('GH', 'غانا', '🇬🇭', 'GHS', 'سيدي', 2, en: 'Ghana'),
+  Country('KE', 'كينيا', '🇰🇪', 'KES', 'شلن', 0, en: 'Kenya'),
 ];
 
 Country countryByCode(String? code) =>

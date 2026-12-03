@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/gold_math.dart';
 import '../data/countries.dart';
+import '../l10n/strings.dart';
 import '../services/price_service.dart';
 
 /// "Tell me when the gram of [karat] in [currency] goes above/below [target]".
@@ -74,8 +75,8 @@ class PriceAlert {
 
   String describe() {
     final cc = c;
-    final dir = above ? 'يرتفع إلى' : 'ينخفض إلى';
-    return 'عيار $karat ${cc.flag} $dir ${target.toStringAsFixed(cc.decimals)} ${cc.unit}';
+    final dir = Lang.t(above ? 'above_short' : 'below_short');
+    return Lang.t('alert_row', {'f': cc.flag, 'k': '$karat', 'dir': dir, 'v': '${target.toStringAsFixed(cc.decimals)} ${cc.unitText}'});
   }
 }
 
@@ -130,13 +131,42 @@ class AlertStore {
   return (fired: fired, updated: updated);
 }
 
+/// "Daily summary" notification settings (opt-in), shared with the background worker.
+class DailySettings {
+  DailySettings(this.prefs);
+  final SharedPreferences prefs;
+  static const onKey = 'daily_on';
+  static const hourKey = 'daily_hour';
+  static const lastKey = 'daily_last';
+
+  bool get on => prefs.getBool(onKey) ?? false;
+  int get hour => (prefs.getInt(hourKey) ?? 10).clamp(0, 23);
+  String? get last => prefs.getString(lastKey);
+
+  /// Due once a day, at or after the chosen hour.
+  bool due(DateTime now) => on && now.hour >= hour && last != dayKey(now);
+
+  Future<void> markSent(DateTime now) => prefs.setString(lastKey, dayKey(now));
+
+  static String dayKey(DateTime d) => '${d.year}-${d.month}-${d.day}';
+}
+
 class AlertController extends ChangeNotifier {
-  AlertController(SharedPreferences prefs) : _store = AlertStore(prefs) {
+  AlertController(SharedPreferences prefs)
+      : _store = AlertStore(prefs),
+        daily = DailySettings(prefs) {
     _alerts = _store.load();
   }
 
   final AlertStore _store;
+  final DailySettings daily;
   late List<PriceAlert> _alerts;
+
+  Future<void> setDaily({bool? on, int? hour}) async {
+    if (on != null) await _store.prefs.setBool(DailySettings.onKey, on);
+    if (hour != null) await _store.prefs.setInt(DailySettings.hourKey, hour);
+    notifyListeners();
+  }
 
   List<PriceAlert> get alerts => List.unmodifiable(_alerts);
   bool get anyEnabled => _alerts.any((a) => a.enabled);

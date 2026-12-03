@@ -22,7 +22,13 @@ flutter drive --driver=test_driver/integration_test.dart \
 MAIN=$?
 sleep 3; kill $WATCH $NOTIF 2>/dev/null
 ALERT=1; [ -f screenshots/alert_ok ] && ALERT=0
+# Home-screen widget: inflate the real layout with sample data and save PNGs.
+( cd android && ./gradlew -q :app:connectedDebugAndroidTest \
+    -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true ) > screenshots/widget_test.txt 2>&1
+WIDGET=$?
+for n in ar en empty; do adb exec-out run-as $PKG cat files/widget_$n.png > screenshots/widget_$n.png 2>/dev/null; done
+tail -15 screenshots/widget_test.txt
 adb shell dumpsys notification --noredact | grep -A8 "pkg=$PKG" > screenshots/notif_dump.txt
-echo "main=$MAIN alert=$ALERT" > screenshots/status.txt
+echo "main=$MAIN alert=$ALERT widget=$WIDGET" > screenshots/status.txt
 grep -E "GOLD|Some tests|All tests|EXCEPTION|Expected|Actual" screenshots/drive.txt | head -40
-[ $MAIN -eq 0 ] && [ $ALERT -eq 0 ]
+[ $MAIN -eq 0 ] && [ $ALERT -eq 0 ] && [ $WIDGET -eq 0 ]

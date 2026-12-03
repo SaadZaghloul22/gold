@@ -49,17 +49,23 @@ Purchase purchase({
 /// Zakat on gold: holdings per karat are converted to pure 24K grams; zakat is due
 /// (2.5% of the value) when the pure weight reaches the nisab of 85 g.
 class ZakatResult {
-  const ZakatResult({required this.pureGrams, required this.value, required this.due});
+  const ZakatResult({required this.pureGrams, required this.value, required this.due, this.nisabPure = nisabGrams});
   final double pureGrams;
   final double value;
   final double due; // 0 below nisab
-  bool get reachesNisab => pureGrams >= nisabGrams;
-  double get missingGrams => reachesNisab ? 0 : nisabGrams - pureGrams;
+  final double nisabPure;
+  bool get reachesNisab => pureGrams >= nisabPure - 1e-9;
+  double get missingGrams => reachesNisab ? 0 : nisabPure - pureGrams;
 }
 
-ZakatResult zakat({required Map<int, double> gramsByKarat, required double price24PerGram}) {
+/// Nisab in pure grams for each basis: 85 g of pure gold, or 85 g of 21K
+/// (Egypt's Dar al-Ifta), which is 74.375 g pure.
+double nisabPureGrams({bool basis21 = false}) => basis21 ? nisabGrams * purity(21) : nisabGrams;
+
+ZakatResult zakat({required Map<int, double> gramsByKarat, required double price24PerGram, bool basis21 = false}) {
   var pure = 0.0;
   gramsByKarat.forEach((k, g) => pure += g * purity(k));
   final value = pure * price24PerGram;
-  return ZakatResult(pureGrams: pure, value: value, due: pure >= nisabGrams ? value * zakatRate : 0);
+  final nisab = nisabPureGrams(basis21: basis21);
+  return ZakatResult(pureGrams: pure, value: value, nisabPure: nisab, due: pure >= nisab - 1e-9 ? value * zakatRate : 0);
 }

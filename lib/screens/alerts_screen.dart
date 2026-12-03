@@ -5,7 +5,9 @@ import 'package:provider/provider.dart';
 import '../core/format.dart';
 import '../core/gold_math.dart';
 import '../core/theme.dart';
+import '../l10n/strings.dart';
 import '../services/alert_service.dart';
+import '../services/store_prompts.dart';
 import '../state/alerts.dart';
 import '../state/prices.dart';
 import '../widgets/common.dart';
@@ -20,41 +22,54 @@ class AlertsScreen extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     final list = a.alerts.reversed.toList();
     return Scaffold(
-      appBar: AppBar(title: const Text('تنبيهات السعر')),
+      appBar: AppBar(title: Text(context.t('alerts_title'))),
       floatingActionButton: FloatingActionButton.extended(
         key: const Key('add-alert'),
         onPressed: () => showAddAlert(context),
         icon: const Icon(Icons.add_alert),
-        label: const Text('تنبيه جديد', style: TextStyle(fontWeight: FontWeight.w800)),
+        label: Text(context.t('new_alert'), style: const TextStyle(fontWeight: FontWeight.w800)),
       ),
-      body: list.isEmpty
-          ? Center(
-              child: Padding(
-                padding: const EdgeInsets.all(32),
-                child: Column(mainAxisSize: MainAxisSize.min, children: [
-                  Icon(Icons.notifications_active_outlined, size: 64, color: GoldColors.gold.withValues(alpha: .7)),
-                  const SizedBox(height: 12),
-                  const Text('لا توجد تنبيهات', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800)),
-                  const SizedBox(height: 6),
-                  Text(
-                    'حدد السعر الذي تنتظره، وسنرسل لك إشعاراً عندما يصل إليه جرام الذهب — حتى والتطبيق مغلق.',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(height: 1.6, color: scheme.onSurface.withValues(alpha: .65)),
-                  ),
-                ]),
-              ),
-            )
-          : ListView.separated(
+      body: ListView.separated(
               padding: const EdgeInsets.fromLTRB(16, 8, 16, 96),
-              itemCount: list.length + 1,
+              itemCount: list.length + 3,
               separatorBuilder: (_, _) => const SizedBox(height: 10),
-              itemBuilder: (context, i) {
-                if (i == list.length) {
-                  return Text(
-                    'يتم فحص السعر تقريباً كل 30 دقيقة في الخلفية، وكل دقيقتين والتطبيق مفتوح. '
-                    'التنبيه يعمل مرة واحدة ثم يتوقف، ويمكنك إعادة تفعيله.',
-                    style: TextStyle(fontSize: 12, height: 1.6, color: scheme.onSurface.withValues(alpha: .6)),
+              itemBuilder: (context, j) {
+                if (j == 0) return const _DailyCard();
+                if (j == 1) {
+                  if (list.isNotEmpty) return const SizedBox.shrink();
+                  return Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 20, 16, 8),
+                    child: Column(mainAxisSize: MainAxisSize.min, children: [
+                      Icon(Icons.notifications_active_outlined, size: 56, color: GoldColors.gold.withValues(alpha: .7)),
+                      const SizedBox(height: 10),
+                      Text(context.t('no_alerts'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800)),
+                      const SizedBox(height: 6),
+                      Text(
+                        context.t('no_alerts_body'),
+                        textAlign: TextAlign.center,
+                        style: TextStyle(height: 1.6, color: scheme.onSurface.withValues(alpha: .65)),
+                      ),
+                    ]),
                   );
+                }
+                final i = j - 2;
+                if (i == list.length) {
+                  return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                    if (list.isNotEmpty)
+                      Text(
+                        context.t('alerts_note'),
+                        style: TextStyle(fontSize: 12, height: 1.6, color: scheme.onSurface.withValues(alpha: .6)),
+                      ),
+                    const SizedBox(height: 10),
+                    Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      const Icon(Icons.widgets_outlined, size: 18, color: GoldColors.goldDeep),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: Text(context.t('widget_tip'),
+                            style: TextStyle(fontSize: 12, height: 1.6, color: scheme.onSurface.withValues(alpha: .7))),
+                      ),
+                    ]),
+                  ]);
                 }
                 final x = list[i];
                 final c = x.c;
@@ -84,17 +99,24 @@ class AlertsScreen extends StatelessWidget {
                         Expanded(
                           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                             Text(
-                              '${c.flag} عيار ${x.karat} ${x.above ? 'فوق' : 'تحت'} ${moneyIn(x.target, c)}',
+                              context.t('alert_row', {
+                                'f': c.flag,
+                                'k': '${x.karat}',
+                                'dir': context.t(x.above ? 'above_short' : 'below_short'),
+                                'v': moneyIn(x.target, c),
+                              }),
                               style: const TextStyle(fontWeight: FontWeight.w800),
                             ),
                             if (x.firedAt != null)
                               Text(
-                                'تحقق ${DateFormat('d MMM h:mm a', 'ar').format(x.firedAt!)}'
-                                '${x.firedPrice == null ? '' : ' عند ${money(x.firedPrice!, c.decimals)}'}',
+                                context.t('fired_at', {'d': DateFormat('d MMM h:mm a', Lang.code).format(x.firedAt!)}) +
+                                    (x.firedPrice == null
+                                        ? ''
+                                        : context.t('fired_price', {'v': money(x.firedPrice!, c.decimals)})),
                                 style: const TextStyle(fontSize: 12, color: GoldColors.up, fontWeight: FontWeight.w700),
                               )
                             else if (now != null)
-                              Text('السعر الآن ${moneyIn(now, c)}',
+                              Text(context.t('price_now', {'v': moneyIn(now, c)}),
                                   style: TextStyle(fontSize: 12, color: scheme.onSurface.withValues(alpha: .6))),
                           ]),
                         ),
@@ -106,7 +128,7 @@ class AlertsScreen extends StatelessWidget {
                           },
                         ),
                         IconButton(
-                          tooltip: 'حذف',
+                          tooltip: context.t('delete'),
                           icon: const Icon(Icons.delete_outline),
                           onPressed: () async {
                             await a.remove(x.id);
@@ -134,8 +156,10 @@ Future<void> showAddAlert(BuildContext context) async {
     final granted = await Notifier.instance.requestPermission();
     if (!granted && context.mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('فعّل إشعارات التطبيق من إعدادات الهاتف حتى يصلك التنبيه.')),
+        SnackBar(content: Text(Lang.t('enable_notif'))),
       );
+    } else {
+      await StorePrompts.maybeAskReview();
     }
   }
 }
@@ -173,13 +197,13 @@ class _AddAlertSheetState extends State<_AddAlertSheet> {
     final t = parseNum(target.text);
     String? hint;
     if (t != null && now != null) {
-      if (above && t <= now) hint = 'السعر الحالي أعلى من هذا بالفعل — سيصلك التنبيه فوراً.';
-      if (!above && t >= now) hint = 'السعر الحالي أقل من هذا بالفعل — سيصلك التنبيه فوراً.';
+      if (above && t <= now) hint = context.t('hint_above');
+      if (!above && t >= now) hint = context.t('hint_below');
     }
     return Padding(
       padding: EdgeInsets.fromLTRB(16, 0, 16, 16 + MediaQuery.viewInsetsOf(context).bottom),
       child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text('تنبيه سعر — ${c.flag} ${c.name}', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800)),
+        Text(context.t('alert_for', {'f': c.flag, 'c': c.label}), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800)),
         const SizedBox(height: 12),
         KaratPicker(
           value: karat,
@@ -191,9 +215,9 @@ class _AddAlertSheetState extends State<_AddAlertSheet> {
         ),
         const SizedBox(height: 12),
         SegmentedButton<bool>(
-          segments: const [
-            ButtonSegment(value: true, label: Text('عندما يرتفع إلى'), icon: Icon(Icons.trending_up)),
-            ButtonSegment(value: false, label: Text('عندما ينخفض إلى'), icon: Icon(Icons.trending_down)),
+          segments: [
+            ButtonSegment(value: true, label: Text(context.t('when_up')), icon: const Icon(Icons.trending_up)),
+            ButtonSegment(value: false, label: Text(context.t('when_down')), icon: const Icon(Icons.trending_down)),
           ],
           selected: {above},
           onSelectionChanged: (s) => setState(() {
@@ -208,12 +232,12 @@ class _AddAlertSheetState extends State<_AddAlertSheet> {
           controller: target,
           keyboardType: const TextInputType.numberWithOptions(decimal: true),
           onChanged: (_) => setState(() {}),
-          decoration: InputDecoration(labelText: 'سعر الجرام المستهدف', suffixText: c.unit),
+          decoration: InputDecoration(labelText: context.t('target_price'), suffixText: c.unitText),
         ),
         if (now != null)
           Padding(
             padding: const EdgeInsets.only(top: 6),
-            child: Text('السعر الحالي: ${moneyIn(now, c)}', style: const TextStyle(fontSize: 13)),
+            child: Text(context.t('current_price', {'v': moneyIn(now, c)}), style: const TextStyle(fontSize: 13)),
           ),
         if (hint != null)
           Padding(
@@ -232,9 +256,70 @@ class _AddAlertSheetState extends State<_AddAlertSheet> {
                   if (context.mounted) Navigator.pop(context, true);
                 },
           style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(50)),
-          child: const Text('حفظ التنبيه', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+          child: Text(context.t('save_alert'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
         ),
       ]),
+    );
+  }
+}
+
+/// Opt-in daily summary notification, with the hour it arrives.
+class _DailyCard extends StatelessWidget {
+  const _DailyCard();
+
+  @override
+  Widget build(BuildContext context) {
+    final a = context.watch<AlertController>();
+    final c = context.select<PriceController, String>((p) => p.country.label);
+    final d = a.daily;
+    final scheme = Theme.of(context).colorScheme;
+    final time = MaterialLocalizations.of(context).formatTimeOfDay(TimeOfDay(hour: d.hour, minute: 0));
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(14, 6, 6, 6),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            const Icon(Icons.wb_sunny_outlined, color: GoldColors.goldDeep),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(context.t('daily_title'), style: const TextStyle(fontWeight: FontWeight.w800)),
+                Text(context.t('daily_sub', {'c': c}),
+                    style: TextStyle(fontSize: 12, height: 1.5, color: scheme.onSurface.withValues(alpha: .65))),
+              ]),
+            ),
+            Switch(
+              key: const Key('daily-switch'),
+              value: d.on,
+              onChanged: (on) async {
+                await a.setDaily(on: on);
+                await syncAlertWork(a.anyEnabled);
+                if (on) {
+                  final granted = await Notifier.instance.requestPermission();
+                  if (!granted && context.mounted) {
+                    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(Lang.t('enable_notif'))));
+                  }
+                }
+              },
+            ),
+          ]),
+          if (d.on)
+            Padding(
+              padding: const EdgeInsetsDirectional.only(start: 34),
+              child: Row(children: [
+                Text(context.t('daily_time', {'t': time}), style: const TextStyle(fontSize: 13)),
+                const Spacer(),
+                TextButton(
+                  onPressed: () async {
+                    final t = await showTimePicker(context: context, initialTime: TimeOfDay(hour: d.hour, minute: 0));
+                    if (t != null) await a.setDaily(hour: t.hour);
+                  },
+                  child: Text(context.t('daily_change_time')),
+                ),
+              ]),
+            ),
+        ]),
+      ),
     );
   }
 }

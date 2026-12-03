@@ -1,6 +1,7 @@
 import 'package:intl/intl.dart';
 
 import '../data/countries.dart';
+import '../l10n/strings.dart';
 
 final _fmtCache = <int, NumberFormat>{};
 
@@ -14,7 +15,7 @@ String money(double v, int decimals) {
   return f.format(v);
 }
 
-String moneyIn(double v, Country c) => '${money(v, c.decimals)} ${c.unit}';
+String moneyIn(double v, Country c) => '${money(v, c.decimals)} ${c.unitText}';
 
 String percent(double v) {
   final s = v.abs().toStringAsFixed(2);
@@ -22,8 +23,9 @@ String percent(double v) {
 }
 
 String grams(double g) {
-  if (g == g.roundToDouble()) return '${g.toStringAsFixed(0)} جم';
-  return '${g.toStringAsFixed(2)} جم';
+  final u = Lang.t('g');
+  if (g == g.roundToDouble()) return '${g.toStringAsFixed(0)} $u';
+  return '${g.toStringAsFixed(2)} $u';
 }
 
 /// Parse a user-entered number, accepting Arabic-Indic digits and the Arabic decimal mark.
@@ -51,8 +53,8 @@ double? parseNum(String s) {
 
 String timeAgo(DateTime t, [DateTime? now]) {
   final d = (now ?? DateTime.now()).difference(t);
-  if (d.inSeconds < 60) return 'الآن';
-  if (d.inMinutes < 60) return 'منذ ${d.inMinutes} دقيقة';
-  if (d.inHours < 24) return 'منذ ${d.inHours} ساعة';
-  return DateFormat('d MMM، h:mm a', 'ar').format(t);
+  if (d.inSeconds < 60) return Lang.t('now');
+  if (d.inMinutes < 60) return Lang.t('min_ago', {'n': '${d.inMinutes}'});
+  if (d.inHours < 24) return Lang.t('hours_ago', {'n': '${d.inHours}'});
+  return DateFormat(Lang.ar ? 'd MMM، h:mm a' : 'd MMM, h:mm a', Lang.code).format(t);
 }

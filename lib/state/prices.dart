@@ -5,25 +5,41 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/gold_math.dart';
 import '../data/countries.dart';
+import '../l10n/strings.dart';
 import '../services/price_service.dart';
 
 /// One row of the price board.
 class PriceRow {
-  const PriceRow(this.label, this.value, {this.sub});
+  const PriceRow(this.label, this.value, {this.sub, this.karat, this.kind = ''});
   final String label;
   final double value;
   final String? sub;
+  final int? karat;
+
+  /// 'ounce', 'tola', 'pound', 'kilo' for the extra rows ('' for karats).
+  final String kind;
 }
 
 class PriceController extends ChangeNotifier {
-  PriceController(this._prefs, this.service, {String? defaultCountry})
+  PriceController(this._prefs, this.service, {String? defaultCountry, String defaultLang = 'ar'})
       : _country = countryByCode(_prefs.getString(_countryKey) ?? defaultCountry),
-        _quote = service.cached;
+        _quote = service.cached {
+    Lang.code = _prefs.getString(_langKey) ?? defaultLang;
+  }
 
   final SharedPreferences _prefs;
   final PriceService service;
   static const _countryKey = 'country';
   static const _themeKey = 'theme';
+  static const _langKey = 'lang';
+
+  /// 'ar' or 'en'.
+  String get lang => Lang.code;
+  Future<void> setLang(String code) async {
+    Lang.code = code;
+    await _prefs.setString(_langKey, code);
+    notifyListeners();
+  }
 
   Country _country;
   Quote? _quote;
@@ -37,7 +53,8 @@ class PriceController extends ChangeNotifier {
   Quote? get quote => _quote;
   List<HistoryDay> get history => _history;
   bool get loading => _loading;
-  String? get error => _error;
+  /// Message for the last failed refresh, in the current language.
+  String? get error => _error == null ? null : Lang.t(_error!);
   bool get hasCountry => _prefs.getString(_countryKey) != null;
 
   /// 0 = system, 1 = light, 2 = dark.
@@ -75,19 +92,19 @@ class PriceController extends ChangeNotifier {
     final out = <PriceRow>[];
     for (final k in karats) {
       final v = gram(k);
-      if (v != null) out.add(PriceRow('عيار $k', v, sub: 'للجرام'));
+      if (v != null) out.add(PriceRow(Lang.t('karat_n', {'k': '$k'}), v, sub: Lang.t('per_gram'), karat: k));
     }
     final o = ounce;
-    if (o != null) out.add(PriceRow('الأونصة', o, sub: '31.10 جم عيار 24'));
+    if (o != null) out.add(PriceRow(Lang.t('ounce'), o, sub: Lang.t('ounce_sub'), kind: 'ounce'));
     final g24 = gram(24);
     if (g24 != null && _country.tola) {
-      out.add(PriceRow('التولة', g24 * tolaGrams, sub: '11.66 جم عيار 24'));
+      out.add(PriceRow(Lang.t('tola'), g24 * tolaGrams, sub: Lang.t('tola_sub'), kind: 'tola'));
     }
     final g21 = gram(21);
     if (g21 != null && _country.code == 'EG') {
-      out.add(PriceRow('الجنيه الذهب', g21 * 8, sub: '8 جم عيار 21'));
+      out.add(PriceRow(Lang.t('gold_pound'), g21 * 8, sub: Lang.t('gold_pound_sub'), kind: 'pound'));
     }
-    if (g24 != null) out.add(PriceRow('الكيلو', g24 * 1000, sub: 'سبيكة عيار 24'));
+    if (g24 != null) out.add(PriceRow(Lang.t('kilo'), g24 * 1000, sub: Lang.t('kilo_sub'), kind: 'kilo'));
     return out;
   }
 
@@ -146,10 +163,10 @@ class PriceController extends ChangeNotifier {
         if (_history.isNotEmpty) _quote = Quote.fromHistory(_history.last);
       }
       _error = _quote == null
-          ? 'تعذّر جلب الأسعار. تأكد من اتصالك بالإنترنت ثم اسحب للتحديث.'
+          ? 'err_none'
           : _quote!.fromHistory
-              ? 'تعذّر جلب السعر اللحظي الآن — يُعرض سعر آخر إغلاق. اسحب للتحديث بعد قليل.'
-              : 'تعذّر التحديث الآن — تُعرض آخر أسعار محفوظة.';
+              ? 'err_history'
+              : 'err_cached';
     } finally {
       _loading = false;
       notifyListeners();

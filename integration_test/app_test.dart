@@ -31,6 +31,7 @@ void main() {
     await prefs.clear();
     await prefs.setString('country', 'SA');
     await prefs.setInt('theme', 2);
+    await prefs.setString('lang', 'ar');
 
     app.main();
     await settle(tester, 1500);
@@ -145,5 +146,22 @@ void main() {
     expect(alerts.alerts.last.enabled, isTrue);
     await binding.takeScreenshot('13_alerts_list');
     await settle(tester, 8000); // let the watcher see the notification
+
+    // English UI: prices and the zakat basis switch.
+    await prices.setLang('en');
+    await settle(tester, 1500);
+    await tapText(tester, 'Prices');
+    await settle(tester, 1500);
+    expect(find.text('21K'), findsWidgets);
+    await binding.takeScreenshot('15_prices_en');
+    await tapText(tester, 'Calculator');
+    await settle(tester);
+    await tapText(tester, 'Gold zakat');
+    await settle(tester);
+    await tester.tap(find.text('85 g of 21K'));
+    await settle(tester);
+    await binding.takeScreenshot('16_zakat_en_21');
+    await prices.setLang('ar');
+    await settle(tester);
   });
 }

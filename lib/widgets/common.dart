@@ -5,6 +5,7 @@ import '../core/format.dart';
 import '../core/theme.dart';
 import '../core/gold_math.dart';
 import '../data/countries.dart';
+import '../l10n/strings.dart';
 import '../state/prices.dart';
 
 /// Tappable "🇸🇦 السعودية · ريال ▾" pill that opens the country picker.
@@ -14,6 +15,7 @@ class CountryButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.select<PriceController, Country>((p) => p.country);
+    context.select<PriceController, String>((p) => p.lang);
     final scheme = Theme.of(context).colorScheme;
     return Material(
       color: scheme.surfaceContainerHigh,
@@ -27,7 +29,7 @@ class CountryButton extends StatelessWidget {
           child: Row(mainAxisSize: MainAxisSize.min, children: [
             Text(c.flag, style: const TextStyle(fontSize: 18)),
             const SizedBox(width: 6),
-            Text(c.name, style: const TextStyle(fontWeight: FontWeight.w700)),
+            Text(c.label, style: const TextStyle(fontWeight: FontWeight.w700)),
             Text(' · ${c.currency}', style: TextStyle(color: scheme.onSurface.withValues(alpha: .6), fontSize: 12)),
             const Icon(Icons.expand_more, size: 18),
           ]),
@@ -62,7 +64,12 @@ class _CountrySheetState extends State<_CountrySheet> {
   Widget build(BuildContext context) {
     final current = context.read<PriceController>().country;
     final list = countries
-        .where((c) => q.isEmpty || c.name.contains(q) || c.currency.toLowerCase().contains(q.toLowerCase()) || c.unit.contains(q))
+        .where((c) =>
+            q.isEmpty ||
+            c.name.contains(q) ||
+            c.en.toLowerCase().contains(q.toLowerCase()) ||
+            c.currency.toLowerCase().contains(q.toLowerCase()) ||
+            c.unit.contains(q))
         .toList();
     return SizedBox(
       height: MediaQuery.sizeOf(context).height * .8,
@@ -71,7 +78,7 @@ class _CountrySheetState extends State<_CountrySheet> {
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: TextField(
             key: const Key('country-search'),
-            decoration: const InputDecoration(prefixIcon: Icon(Icons.search), hintText: 'ابحث عن دولة أو عملة'),
+            decoration: InputDecoration(prefixIcon: const Icon(Icons.search), hintText: context.t('country_search')),
             onChanged: (v) => setState(() => q = v.trim()),
           ),
         ),
@@ -83,8 +90,8 @@ class _CountrySheetState extends State<_CountrySheet> {
               return ListTile(
                 key: Key('country-${c.code}'),
                 leading: Text(c.flag, style: const TextStyle(fontSize: 26)),
-                title: Text(c.name, style: const TextStyle(fontWeight: FontWeight.w700)),
-                subtitle: Text('${c.unit} · ${c.currency}'),
+                title: Text(c.label, style: const TextStyle(fontWeight: FontWeight.w700)),
+                subtitle: Text(Lang.ar ? '${c.unit} · ${c.currency}' : c.currency),
                 trailing: c.code == current.code ? Icon(Icons.check_circle, color: Theme.of(context).colorScheme.primary) : null,
                 onTap: () => Navigator.pop(context, c),
               );
@@ -153,9 +160,7 @@ class SectionTitle extends StatelessWidget {
       );
 }
 
-const disclaimerText =
-    'الأسعار استرشادية محسوبة من السعر العالمي للذهب (السبوت) وأسعار صرف العملات، ولا تشمل المصنعية أو الضريبة، '
-    'وقد تختلف عن أسعار محلات الصاغة والبنوك.';
+String get disclaimerText => Lang.t('disclaimer');
 
 /// Full-width karat selector: 24 · 22 · 21 · 18 · 14.
 class KaratPicker extends StatelessWidget {
@@ -165,7 +170,7 @@ class KaratPicker extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Row(children: [
-        const Text('العيار', style: TextStyle(fontWeight: FontWeight.w700)),
+        Text(context.t('karat'), style: const TextStyle(fontWeight: FontWeight.w700)),
         const SizedBox(width: 10),
         Expanded(
           child: SegmentedButton<int>(
