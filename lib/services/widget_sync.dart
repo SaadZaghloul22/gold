@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
-import 'package:home_widget/home_widget.dart';
+import 'package:flutter/services.dart';
 import 'package:intl/intl.dart' show DateFormat;
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -50,10 +50,13 @@ class Snapshot {
   }
 }
 
-/// Writes the widget data and asks Android to redraw the widget.
+/// Writes the widget data to shared preferences (read by GoldWidgetProvider.kt from
+/// the same "FlutterSharedPreferences" file) and asks Android to redraw the widget.
+/// From the background worker the redraw request is not available; the widget then
+/// picks the new data up on its own 30-minute update.
 class WidgetSync {
   WidgetSync._();
-  static const provider = 'com.goldprices.today.GoldWidgetProvider';
+  static const _channel = MethodChannel('gold/widget');
 
   /// Keys read by GoldWidgetProvider.kt.
   static Map<String, String> data(Snapshot s) {
@@ -74,12 +77,18 @@ class WidgetSync {
 
   static Future<void> push(Snapshot s) async {
     try {
+      final prefs = await SharedPreferences.getInstance();
       for (final e in data(s).entries) {
-        await HomeWidget.saveWidgetData<String>(e.key, e.value);
+        await prefs.setString(e.key, e.value);
       }
-      await HomeWidget.updateWidget(qualifiedAndroidName: provider);
     } catch (e) {
-      debugPrint('widget: $e');
+      debugPrint('widget data: $e');
+      return;
+    }
+    try {
+      await _channel.invokeMethod<void>('update');
+    } catch (_) {
+      // background isolate or tests: no channel; the widget refreshes on its own
     }
   }
 }
