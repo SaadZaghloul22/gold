@@ -198,12 +198,9 @@ void main() {
     shell.go(0);
     await settle(tester);
     await shot(tester, 'en_06_prices_ae');
-    await prices.setLang('ar');
-    await prices.setCountry(countryByCode('SA'));
-    await settle(tester);
-
     prices.stop();
     await tester.pumpWidget(const SizedBox());
-    await settle(tester);
+    // Let any idle HTTP connection timer expire inside the fake clock.
+    await tester.pump(const Duration(seconds: 30));
   });
 }
