@@ -1,0 +1,342 @@
+Resolving dependencies...
+Downloading packages...
+  cross_file 0.3.5+5 (0.4.0 available)
+  flutter_local_notifications 22.3.3 (23.0.4 available)
+  flutter_local_notifications_linux 8.0.2 (9.0.0 available)
+  flutter_local_notifications_platform_interface 12.2.0 (13.0.0 available)
+  flutter_local_notifications_web 1.0.0 (2.0.0 available)
+  flutter_local_notifications_windows 3.1.1 (4.0.1 available)
+  in_app_update 4.2.5 (5.0.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  petitparser 7.1.0 (7.2.0 available)
+  test_api 0.7.12 (0.7.15 available)
+Got dependencies!
+10 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleDebug'...                          
+Loading package information...                                                  
+Loading local repository...                                                     
+[                                       ] 3% Loading local repository...        
+[                                       ] 3% Fetch remote repository...         
+[=                                      ] 3% Fetch remote repository...         
+[=                                      ] 4% Fetch remote repository...         
+[=                                      ] 5% Fetch remote repository...         
+[==                                     ] 5% Fetch remote repository...         
+[==                                     ] 6% Fetch remote repository...         
+[==                                     ] 7% Fetch remote repository...         
+[==                                     ] 7% Computing updates...               
+[===                                    ] 8% Computing updates...               
+[===                                    ] 10% Computing updates...              
+[===                                    ] 10% Installing NDK (Side by side) 28.2
+[===                                    ] 10% Downloading android-ndk-r28c-linux
+[====                                   ] 10% Downloading android-ndk-r28c-linux
+[====                                   ] 11% Downloading android-ndk-r28c-linux
+[====                                   ] 12% Downloading android-ndk-r28c-linux
+[=====                                  ] 13% Downloading android-ndk-r28c-linux
+[=====                                  ] 14% Downloading android-ndk-r28c-linux
+[=====                                  ] 15% Downloading android-ndk-r28c-linux
+[======                                 ] 15% Downloading android-ndk-r28c-linux
+[======                                 ] 16% Downloading android-ndk-r28c-linux
+[======                                 ] 17% Downloading android-ndk-r28c-linux
+[=======                                ] 18% Downloading android-ndk-r28c-linux
+[=======                                ] 19% Downloading android-ndk-r28c-linux
+[=======                                ] 20% Downloading android-ndk-r28c-linux
+[========                               ] 20% Downloading android-ndk-r28c-linux
+[========                               ] 21% Downloading android-ndk-r28c-linux
+[========                               ] 22% Downloading android-ndk-r28c-linux
+[=========                              ] 23% Downloading android-ndk-r28c-linux
+[=========                              ] 24% Downloading android-ndk-r28c-linux
+[=========                              ] 25% Downloading android-ndk-r28c-linux
+[==========                             ] 25% Downloading android-ndk-r28c-linux
+[==========                             ] 26% Downloading android-ndk-r28c-linux
+[==========                             ] 27% Downloading android-ndk-r28c-linux
+[===========                            ] 28% Downloading android-ndk-r28c-linux
+[===========                            ] 29% Downloading android-ndk-r28c-linux
+[===========                            ] 30% Downloading android-ndk-r28c-linux
+[============                           ] 30% Downloading android-ndk-r28c-linux
+[============                           ] 31% Downloading android-ndk-r28c-linux
+[============                           ] 32% Downloading android-ndk-r28c-linux
+[============                           ] 33% Downloading android-ndk-r28c-linux
+[============                           ] 33% Unzipping...                      
+[============                           ] 33% Unzipping... android-ndk-r28c/    
+[============                           ] 33% Unzipping... android-ndk-r28c/READ
+[=============                          ] 33% Unzipping... android-ndk-r28c/READ
+[=============                          ] 33% Unzipping... android-ndk-r28c/meta
+[=============                          ] 33% Unzipping... android-ndk-r28c/shad
+[=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+[=============                          ] 33% Unzipping... android-ndk-r28c/wrap
+[=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+[=============                          ] 33% Unzipping... android-ndk-r28c/tool
+[=============                          ] 34% Unzipping... android-ndk-r28c/tool
+[=============                          ] 35% Unzipping... android-ndk-r28c/tool
+[==============                         ] 35% Unzipping... android-ndk-r28c/tool
+[==============                         ] 36% Unzipping... android-ndk-r28c/tool
+[==============                         ] 37% Unzipping... android-ndk-r28c/tool
+[===============                        ] 38% Unzipping... android-ndk-r28c/tool
+[===============                        ] 39% Unzipping... android-ndk-r28c/tool
+[===============                        ] 40% Unzipping... android-ndk-r28c/tool
+[================                       ] 40% Unzipping... android-ndk-r28c/tool
+[================                       ] 41% Unzipping... android-ndk-r28c/tool
+[================                       ] 42% Unzipping... android-ndk-r28c/tool
+[=================                      ] 43% Unzipping... android-ndk-r28c/tool
+[=================                      ] 44% Unzipping... android-ndk-r28c/tool
+[=================                      ] 45% Unzipping... android-ndk-r28c/tool
+[==================                     ] 45% Unzipping... android-ndk-r28c/tool
+[==================                     ] 46% Unzipping... android-ndk-r28c/tool
+[==================                     ] 47% Unzipping... android-ndk-r28c/tool
+[===================                    ] 48% Unzipping... android-ndk-r28c/tool
+[===================                    ] 49% Unzipping... android-ndk-r28c/tool
+[===================                    ] 50% Unzipping... android-ndk-r28c/tool
+[====================                   ] 50% Unzipping... android-ndk-r28c/tool
+[====================                   ] 51% Unzipping... android-ndk-r28c/tool
+[====================                   ] 52% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 53% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 54% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 54% Unzipping... android-ndk-r28c/buil
+[=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+[=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+[=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+[=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+[=====================                  ] 54% Unzipping... android-ndk-r28c/pyth
+[=====================                  ] 54% Unzipping... android-ndk-r28c/preb
+[=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+[=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+[=====================                  ] 54% Unzipping... android-ndk-r28c/simp
+[=====================                  ] 55% Unzipping... android-ndk-r28c/simp
+[=====================                  ] 55% Unzipping... android-ndk-r28c/CHAN
+[=======================================] 100% Unzipping... android-ndk-r28c/CHA
+
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): in_app_review, in_app_update, workmanager_android
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Checking the license for package CMake 3.22.1 in /usr/local/lib/android/sdk/licenses
+License for package CMake 3.22.1 accepted.
+Preparing "Install CMake 3.22.1 v.3.22.1".
+"Install CMake 3.22.1 v.3.22.1" ready.
+Installing CMake 3.22.1 in /usr/local/lib/android/sdk/cmake/3.22.1
+"Install CMake 3.22.1 v.3.22.1" complete.
+"Install CMake 3.22.1 v.3.22.1" finished.
+Running Gradle task 'assembleDebug'...                            347.1s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...          643ms
+I/Choreographer( 8866): Skipped 70 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 8866): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:43503/AZgcKEmZFv4=/
+VMServiceFlutterDriver: Isolate found with number: 8752484078675819
+VMServiceFlutterDriver: Isolate 8752484078675819 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 8866): 00:00 +0: screens render with live prices
+VMServiceFlutterDriver: Connected to Flutter application.
+D/FlutterJNI( 8866): Sending viewport metrics to the engine.
+D/FlutterJNI( 8866): Sending viewport metrics to the engine.
+D/FlutterJNI( 8866): Sending viewport metrics to the engine.
+D/SharedPreferencesImpl( 8866): Time required to fsync /data/user/0/com.goldprices.today/shared_prefs/notification_plugin_cache.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 0, <128: 0, <256: 0, <512: 1, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+D/ProfileInstaller( 8866): Installing profile for com.goldprices.today
+I/PlayCore( 8866): UID: [10192]  PID: [8866] AppUpdateService : requestUpdateInfo(com.goldprices.today)
+I/PlayCore( 8866): UID: [10192]  PID: [8866] AppUpdateService : Initiate binding to the service.
+I/PlayCore( 8866): UID: [10192]  PID: [8866] AppUpdateService : Failed to bind to the service.
+I/flutter ( 8866): update: PlatformException(TASK_FAILURE, Failed to bind to the service., null, null)
+D/EGL_emulation( 8866): app_time_stats: avg=1423.16ms min=238.25ms max=2608.08ms count=2
+D/EGL_emulation( 8866): app_time_stats: avg=140.08ms min=63.19ms max=349.70ms count=10
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/CompatibilityChangeReporter( 8866): Compat change id reported: 236825255; UID 10192; state: ENABLED
+D/EGL_emulation( 8866): app_time_stats: avg=2069.28ms min=2069.28ms max=2069.28ms count=1
+I/oldprices.today( 8866): NativeAlloc concurrent copying GC freed 28333(1974KB) AllocSpace objects, 41(2036KB) LOS objects, 49% free, 3566KB/7133KB, paused 49us,8us total 209.778ms
+D/EGL_emulation( 8866): app_time_stats: avg=130.99ms min=90.31ms max=292.45ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=117.36ms min=102.01ms max=123.96ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=117.21ms min=106.86ms max=139.35ms count=9
+I/flutter ( 8866): GOLD: xau=3748.919922 sar24=451.98931655601456 change=5.98294091628478 hist=365
+D/EGL_emulation( 8866): app_time_stats: avg=3765.56ms min=3765.56ms max=3765.56ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=451.87ms min=121.83ms max=1109.06ms count=3
+D/EGL_emulation( 8866): app_time_stats: avg=97.86ms min=23.72ms max=125.50ms count=11
+D/EGL_emulation( 8866): app_time_stats: avg=2709.77ms min=2709.77ms max=2709.77ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=228.56ms min=113.56ms max=788.14ms count=6
+D/EGL_emulation( 8866): app_time_stats: avg=101.36ms min=35.30ms max=122.97ms count=11
+D/EGL_emulation( 8866): app_time_stats: avg=131.07ms min=59.41ms max=341.01ms count=8
+D/EGL_emulation( 8866): app_time_stats: avg=108.82ms min=64.95ms max=127.91ms count=10
+D/EGL_emulation( 8866): app_time_stats: avg=4389.09ms min=4389.09ms max=4389.09ms count=1
+I/ImeTracker( 8866): com.goldprices.today:b4beee03: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:b4beee03: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F....ID 0,0-1080,2400 #1} is not served.
+I/ImeTracker( 8866): com.goldprices.today:69986d30: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:69986d30: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F....ID 0,0-1080,2400 #1} is not served.
+I/AssistStructure( 8866): Flattened final assist data: 472 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 8866): app_time_stats: avg=177.73ms min=110.38ms max=355.19ms count=6
+D/EGL_emulation( 8866): app_time_stats: avg=116.27ms min=106.55ms max=126.34ms count=9
+I/ImeTracker( 8866): com.goldprices.today:a62cbac7: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:a62cbac7: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/WindowOnBackDispatcher( 8866): sendCancelIfRunning: isInProgress=falsecallback=io.flutter.embedding.android.FlutterActivity$1@fe09fa3
+D/EGL_emulation( 8866): app_time_stats: avg=106.03ms min=45.00ms max=139.84ms count=10
+D/EGL_emulation( 8866): app_time_stats: avg=116.74ms min=111.59ms max=122.01ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=94.99ms min=52.39ms max=127.03ms count=11
+D/EGL_emulation( 8866): app_time_stats: avg=108.72ms min=73.12ms max=121.07ms count=10
+D/EGL_emulation( 8866): app_time_stats: avg=3242.95ms min=370.65ms max=6115.24ms count=2
+D/EGL_emulation( 8866): app_time_stats: avg=128.78ms min=68.72ms max=347.36ms count=8
+D/EGL_emulation( 8866): app_time_stats: avg=110.17ms min=78.03ms max=120.63ms count=10
+D/EGL_emulation( 8866): app_time_stats: avg=99.58ms min=50.81ms max=120.94ms count=11
+I/ImeTracker( 8866): com.goldprices.today:52f7a0d7: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:52f7a0d7: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/ImeTracker( 8866): com.goldprices.today:fcd36a7d: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:fcd36a7d: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+D/EGL_emulation( 8866): app_time_stats: avg=119.25ms min=109.75ms max=131.75ms count=9
+I/AssistStructure( 8866): Flattened final assist data: 472 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 8866): app_time_stats: avg=117.10ms min=92.54ms max=141.80ms count=9
+I/ImeTracker( 8866): com.goldprices.today:ea507058: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:ea507058: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/WindowOnBackDispatcher( 8866): sendCancelIfRunning: isInProgress=falsecallback=io.flutter.embedding.android.FlutterActivity$1@fe09fa3
+D/EGL_emulation( 8866): app_time_stats: avg=109.47ms min=48.92ms max=139.53ms count=10
+D/EGL_emulation( 8866): app_time_stats: avg=114.42ms min=104.88ms max=126.36ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=117.17ms min=111.75ms max=121.79ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=8174.62ms min=8174.62ms max=8174.62ms count=1
+D/FlutterJNI( 8866): Sending viewport metrics to the engine.
+D/EGL_emulation( 8866): app_time_stats: avg=224.21ms min=112.99ms max=498.64ms count=5
+D/EGL_emulation( 8866): app_time_stats: avg=116.29ms min=106.88ms max=122.96ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=100.07ms min=44.01ms max=122.52ms count=11
+D/EGL_emulation( 8866): app_time_stats: avg=127.77ms min=104.79ms max=186.87ms count=8
+D/EGL_emulation( 8866): app_time_stats: avg=4176.94ms min=4176.94ms max=4176.94ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=180.45ms min=28.55ms max=605.48ms count=6
+D/EGL_emulation( 8866): app_time_stats: avg=116.62ms min=107.86ms max=123.47ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=117.02ms min=111.78ms max=125.58ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.82ms min=108.20ms max=125.56ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.68ms min=110.88ms max=126.01ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=5394.34ms min=5394.34ms max=5394.34ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=122.95ms min=30.14ms max=538.69ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.76ms min=94.72ms max=137.33ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=2868.18ms min=2868.18ms max=2868.18ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=171.23ms min=109.27ms max=549.79ms count=8
+D/EGL_emulation( 8866): app_time_stats: avg=99.10ms min=20.37ms max=126.39ms count=11
+I/ImeTracker( 8866): com.goldprices.today:52891f39: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:52891f39: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/ImeTracker( 8866): com.goldprices.today:9ecd012f: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:9ecd012f: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/AssistStructure( 8866): Flattened final assist data: 384 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 8866): app_time_stats: avg=112.90ms min=45.94ms max=139.45ms count=9
+I/ImeTracker( 8866): com.goldprices.today:147a40bd: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:147a40bd: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/ImeTracker( 8866): com.goldprices.today:c6c41719: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:c6c41719: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/AssistStructure( 8866): Flattened final assist data: 384 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 8866): app_time_stats: avg=111.17ms min=44.42ms max=139.97ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=101.52ms min=22.24ms max=316.69ms count=10
+I/ImeTracker( 8866): com.goldprices.today:4ef3fd59: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:4ef3fd59: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 8866): app_time_stats: avg=116.61ms min=110.65ms max=121.70ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.69ms min=108.69ms max=125.33ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=7475.71ms min=7475.71ms max=7475.71ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=181.26ms min=114.56ms max=567.76ms count=7
+D/EGL_emulation( 8866): app_time_stats: avg=102.85ms min=32.72ms max=136.22ms count=10
+I/ImeTracker( 8866): com.goldprices.today:dd4d028f: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:dd4d028f: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/ImeTracker( 8866): com.goldprices.today:a953c0ed: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:a953c0ed: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/AssistStructure( 8866): Flattened final assist data: 384 bytes, containing 1 windows, 3 views
+I/ImeTracker( 8866): com.goldprices.today:f002bc26: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:f002bc26: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/ImeTracker( 8866): com.goldprices.today:a456246: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:a456246: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/AssistStructure( 8866): Flattened final assist data: 384 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 8866): app_time_stats: avg=105.70ms min=47.52ms max=133.57ms count=10
+I/ImeTracker( 8866): com.goldprices.today:e1429c4a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:e1429c4a: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 8866): app_time_stats: avg=117.91ms min=95.69ms max=138.95ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.55ms min=112.00ms max=124.56ms count=9
+E/AccessibilityBridge( 8866): Scroll index is out of bounds.
+D/EGL_emulation( 8866): app_time_stats: avg=101.92ms min=53.76ms max=165.90ms count=10
+D/EGL_emulation( 8866): app_time_stats: avg=6715.97ms min=6715.97ms max=6715.97ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=167.79ms min=113.60ms max=579.91ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=86.08ms min=17.61ms max=119.90ms count=12
+D/EGL_emulation( 8866): app_time_stats: avg=2314.55ms min=2314.55ms max=2314.55ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=145.16ms min=113.54ms max=316.09ms count=7
+D/EGL_emulation( 8866): app_time_stats: avg=100.93ms min=44.20ms max=119.86ms count=11
+D/EGL_emulation( 8866): app_time_stats: avg=2008.67ms min=2008.67ms max=2008.67ms count=1
+I/ImeTracker( 8866): com.goldprices.today:cab8553b: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:cab8553b: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/ImeTracker( 8866): com.goldprices.today:9bd40a23: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:9bd40a23: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 8866): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{bc4e6ce VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} is not served.
+I/AssistStructure( 8866): Flattened final assist data: 388 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 8866): app_time_stats: avg=145.42ms min=114.27ms max=250.91ms count=7
+I/ImeTracker( 8866): com.goldprices.today:2e8462c4: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 8866): com.goldprices.today:2e8462c4: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/WindowOnBackDispatcher( 8866): sendCancelIfRunning: isInProgress=falsecallback=io.flutter.embedding.android.FlutterActivity$1@fe09fa3
+D/CompatibilityChangeReporter( 8866): Compat change id reported: 194532703; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter( 8866): Compat change id reported: 253665015; UID 10192; state: ENABLED
+D/WM-SystemJobScheduler( 8866): Scheduling work ID f564661e-6c47-4cd6-b277-049445b4ca23Job ID 0
+D/WM-GreedyScheduler( 8866): Starting tracking for f564661e-6c47-4cd6-b277-049445b4ca23
+D/WM-WorkConstraintsTrack( 8866): NetworkRequestConstraintController register shared callback
+D/WM-PackageManagerHelper( 8866): androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+D/WM-WorkConstraintsTrack( 8866): NetworkRequestConstraintController onCapabilitiesChanged callback
+D/WM-WorkConstraintsTrack( 8866): Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+D/WM-WorkConstraintsTrack( 8866): NetworkRequestConstraintController onBlockedStatusChanged callback false
+D/WM-GreedyScheduler( 8866): Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=f564661e-6c47-4cd6-b277-049445b4ca23, generation=0)
+D/WM-SystemJobService( 8866): onStartJob for WorkGenerationalId(workSpecId=f564661e-6c47-4cd6-b277-049445b4ca23, generation=0)
+D/WM-Processor( 8866): Processor: processing WorkGenerationalId(workSpecId=f564661e-6c47-4cd6-b277-049445b4ca23, generation=0)
+D/WM-Processor( 8866): Work WorkGenerationalId(workSpecId=f564661e-6c47-4cd6-b277-049445b4ca23, generation=0) is already enqueued for processing
+D/CompatibilityChangeReporter( 8866): Compat change id reported: 263076149; UID 10192; state: ENABLED
+D/WM-WorkerWrapper( 8866): Starting work for dev.fluttercommunity.workmanager.BackgroundWorker
+I/flutter ( 8866): [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+D/EGL_emulation( 8866): app_time_stats: avg=124.80ms min=25.13ms max=535.94ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=172.59ms min=112.23ms max=418.10ms count=6
+I/WM-WorkerWrapper( 8866): Worker result SUCCESS for Work [ id=f564661e-6c47-4cd6-b277-049445b4ca23, tags={ dev.fluttercommunity.workmanager.BackgroundWorker } ]
+D/WM-Processor( 8866): Processor f564661e-6c47-4cd6-b277-049445b4ca23 executed; reschedule = false
+D/WM-GreedyScheduler( 8866): Stopping tracking for WorkGenerationalId(workSpecId=f564661e-6c47-4cd6-b277-049445b4ca23, generation=0)
+D/WM-SystemJobService( 8866): f564661e-6c47-4cd6-b277-049445b4ca23 executed on JobScheduler
+D/WM-GreedyScheduler( 8866): Cancelling work ID f564661e-6c47-4cd6-b277-049445b4ca23
+D/WM-SystemJobScheduler( 8866): Scheduling work ID f564661e-6c47-4cd6-b277-049445b4ca23Job ID 0
+D/WM-WorkConstraintsTrack( 8866): NetworkRequestConstraintController unregister shared callback
+D/EGL_emulation( 8866): app_time_stats: avg=139.31ms min=100.48ms max=232.42ms count=8
+D/EGL_emulation( 8866): app_time_stats: avg=127.51ms min=31.72ms max=328.42ms count=8
+D/EGL_emulation( 8866): app_time_stats: avg=323.91ms min=98.86ms max=1395.76ms count=7
+D/EGL_emulation( 8866): app_time_stats: avg=153.93ms min=55.73ms max=485.01ms count=7
+D/EGL_emulation( 8866): app_time_stats: avg=116.99ms min=114.24ms max=120.63ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.06ms min=105.38ms max=128.75ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.81ms min=89.27ms max=141.06ms count=9
+I/flutter ( 8866): GOLD_ALERTS: 1:false:387.3233833646133,2:true:null
+D/EGL_emulation( 8866): app_time_stats: avg=11809.61ms min=11809.61ms max=11809.61ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=156.97ms min=114.44ms max=397.38ms count=7
+D/EGL_emulation( 8866): app_time_stats: avg=116.52ms min=115.26ms max=118.90ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.59ms min=115.26ms max=118.13ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.59ms min=114.19ms max=119.65ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.83ms min=102.27ms max=130.84ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=118.38ms min=113.54ms max=136.12ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=116.91ms min=115.14ms max=117.68ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=118.36ms min=111.83ms max=132.12ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=117.30ms min=114.80ms max=122.30ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=151.28ms min=109.88ms max=361.19ms count=7
+D/EGL_emulation( 8866): app_time_stats: avg=118.62ms min=115.77ms max=133.11ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=115.16ms min=37.41ms max=315.70ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=104.61ms min=37.63ms max=126.90ms count=10
+D/EGL_emulation( 8866): app_time_stats: avg=13747.93ms min=13747.93ms max=13747.93ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=189.62ms min=113.25ms max=549.40ms count=6
+E/AccessibilityBridge( 8866): Scroll index is out of bounds.
+D/EGL_emulation( 8866): app_time_stats: avg=94.87ms min=19.44ms max=119.24ms count=11
+D/EGL_emulation( 8866): app_time_stats: avg=145.65ms min=114.75ms max=318.37ms count=7
+D/EGL_emulation( 8866): app_time_stats: avg=87.31ms min=22.38ms max=121.99ms count=12
+E/AccessibilityBridge( 8866): Scroll index is out of bounds.
+D/EGL_emulation( 8866): app_time_stats: avg=87.42ms min=18.76ms max=125.78ms count=12
+D/EGL_emulation( 8866): app_time_stats: avg=116.82ms min=113.62ms max=120.37ms count=9
+D/EGL_emulation( 8866): app_time_stats: avg=6117.83ms min=6117.83ms max=6117.83ms count=1
+D/EGL_emulation( 8866): app_time_stats: avg=210.04ms min=115.21ms max=560.55ms count=5
+D/EGL_emulation( 8866): app_time_stats: avg=116.63ms min=115.54ms max=117.71ms count=9
+I/flutter ( 8866): 01:35 +1: (tearDownAll)
+I/flutter ( 8866): 01:36 +2: All tests passed!
+D/EGL_emulation( 8866): app_time_stats: avg=2456.84ms min=2456.84ms max=2456.84ms count=1
+All tests passed.
