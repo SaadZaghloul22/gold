@@ -175,8 +175,6 @@ void main() {
     await initializeDateFormatting('en');
     shell.go(0);
     await settle(tester, 1200);
-    await tester.drag(find.byType(ListView).first, const Offset(0, 900));
-    await settle(tester);
     await shot(tester, 'en_01_prices');
     shell.go(1);
     await settle(tester);
