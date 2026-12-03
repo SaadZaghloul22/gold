@@ -200,7 +200,11 @@ void main() {
     await shot(tester, 'en_06_prices_ae');
     prices.stop();
     await tester.pumpWidget(const SizedBox());
-    // Let any idle HTTP connection timer expire inside the fake clock.
-    await tester.pump(const Duration(seconds: 30));
+    // Requests started inside the fake clock finish in real time and then leave
+    // fake timers (timeouts, idle connections): let both clocks run them out.
+    for (var i = 0; i < 6; i++) {
+      await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 2)));
+      await tester.pump(const Duration(seconds: 20));
+    }
   });
 }
