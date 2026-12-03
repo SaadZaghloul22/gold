@@ -18,8 +18,9 @@ class Lang {
 
 extension Tr on BuildContext {
   /// Text in the current language; rebuilds the widget when the language changes.
+  /// (watch, not select: it is also used inside list item builders.)
   String t(String key, [Map<String, String> args = const {}]) {
-    select<PriceController, String>((p) => p.lang);
+    watch<PriceController>();
     return Lang.t(key, args);
   }
 }

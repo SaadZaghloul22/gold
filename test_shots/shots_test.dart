@@ -161,11 +161,44 @@ void main() {
     await shot(tester, '10_alerts_empty');
     await alerts.add(country: 'SA', karat: 21, above: true, target: (prices.gram(21)! * 1.02).roundToDouble());
     await alerts.add(country: 'SA', karat: 24, above: false, target: (prices.gram(24)! * .97).roundToDouble());
+    await alerts.setDaily(on: true, hour: 9);
     await settle(tester);
     await shot(tester, '11_alerts_list');
     await tester.tap(find.byKey(const Key('add-alert')));
     await settle(tester);
     await shot(tester, '12_alert_sheet');
+
+    // Store set in English
+    await prices.setLang('en');
+    await initializeDateFormatting('en');
+    shell.go(0);
+    await settle(tester, 1200);
+    await tester.drag(find.byType(ListView).first, const Offset(0, 900));
+    await settle(tester);
+    await shot(tester, 'en_01_prices');
+    shell.go(1);
+    await settle(tester);
+    await shot(tester, 'en_02_chart');
+    shell.go(2);
+    await settle(tester);
+    await tester.tap(find.text('Gold zakat'));
+    await settle(tester);
+    await tester.drag(find.byType(ListView).last, const Offset(0, -500));
+    await settle(tester);
+    await shot(tester, 'en_03_zakat');
+    await tester.tap(find.text('Jewellery value'));
+    await settle(tester);
+    await shot(tester, 'en_04_jewelry');
+    shell.go(3);
+    await settle(tester);
+    await shot(tester, 'en_05_alerts');
+    await prices.setCountry(countryByCode('AE'));
+    shell.go(0);
+    await settle(tester);
+    await shot(tester, 'en_06_prices_ae');
+    await prices.setLang('ar');
+    await prices.setCountry(countryByCode('SA'));
+    await settle(tester);
 
     prices.stop();
     await tester.pumpWidget(const SizedBox());
