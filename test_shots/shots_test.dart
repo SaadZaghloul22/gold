@@ -167,6 +167,8 @@ void main() {
     await tester.tap(find.byKey(const Key('add-alert')));
     await settle(tester);
     await shot(tester, '12_alert_sheet');
+    Navigator.of(tester.element(find.byType(TextField).last)).pop();
+    await settle(tester);
 
     // Store set in English
     await prices.setLang('en');
