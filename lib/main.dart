@@ -13,6 +13,7 @@ import 'services/price_service.dart';
 import 'services/store_prompts.dart';
 import 'state/alerts.dart';
 import 'state/prices.dart';
+import 'ads/ads.dart';
 
 /// Picks the starting country from the phone's region (Saudi Arabia otherwise).
 String guessCountry() {
@@ -37,6 +38,7 @@ Future<void> main() async {
   await StorePrompts.init(prefs);
   final alerts = AlertController(prefs);
 
+  Ads.init(const AdIds('ca-app-pub-1982414703735990/2412299394', 'ca-app-pub-1982414703735990/9028990276'));
   runApp(
     MultiProvider(
       providers: [

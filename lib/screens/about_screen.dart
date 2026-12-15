@@ -2,8 +2,9 @@ import 'package:flutter/material.dart';
 
 import '../l10n/strings.dart';
 import '../widgets/common.dart';
+import '../ads/ads.dart';
 
-const appVersion = '1.1.0';
+const appVersion = '1.2.0';
 
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
@@ -25,6 +26,7 @@ class AboutScreen extends StatelessWidget {
           Text(context.t('sources_body'), style: body()),
           SectionTitle(context.t('note_title')),
           Text(disclaimerText, style: body()),
+          const AdsPrivacyTile(),
           SectionTitle(context.t('privacy_title')),
           Text(context.t('privacy_body'), style: body()),
           SectionTitle(context.t('zakat_title')),

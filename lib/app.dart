@@ -13,6 +13,7 @@ import 'services/store_prompts.dart';
 import 'services/widget_sync.dart';
 import 'state/alerts.dart';
 import 'state/prices.dart';
+import 'ads/ads.dart';
 
 final navigatorKey = GlobalKey<NavigatorState>();
 final messengerKey = GlobalKey<ScaffoldMessengerState>();
@@ -25,6 +26,8 @@ class GoldApp extends StatelessWidget {
     final mode = context.select<PriceController, int>((p) => p.themeMode);
     final lang = context.select<PriceController, String>((p) => p.lang);
     return MaterialApp(
+      navigatorObservers: [Ads.observer],
+      builder: (context, child) => AdsFrame(child: child!),
       navigatorKey: navigatorKey,
       scaffoldMessengerKey: messengerKey,
       title: Lang.t('app'),
