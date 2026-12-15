@@ -188,8 +188,7 @@ class _FramedState extends State<_Framed> {
   }
 
   Future<void> _load() async {
-    final orientation = MediaQuery.orientationOf(context);
-    final size = await AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(orientation, _width);
+    final size = await AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(_width);
     if (!mounted || size == null) return;
     await _ad?.dispose();
     _loaded = false;
