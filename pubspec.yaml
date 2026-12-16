@@ -1,7 +1,7 @@
 name: gold_prices
 description: "Gold prices today — gold gram price by karat across the Gulf and beyond, with calculators, alerts and a home-screen widget. Arabic & English."
 publish_to: 'none'
-version: 1.2.0+4
+version: 1.2.1+5
 
 environment:
   sdk: ^3.13.7
