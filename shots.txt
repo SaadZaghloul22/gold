@@ -1,0 +1,4 @@
+00:00 +0: loading /home/runner/work/gold/gold/test_shots/shots_test.dart
+00:00 +0: store and review screenshots
+SHOTS: xau=3667.149902 sar24=442.1306969472889 hist=365 change=3.671281190632373
+00:21 +1: All tests passed!
