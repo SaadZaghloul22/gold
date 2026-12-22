@@ -1,0 +1,611 @@
+Resolving dependencies...
+Downloading packages...
+  cross_file 0.3.5+5 (0.4.1 available)
+  flutter_local_notifications 22.3.3 (23.2.0 available)
+  flutter_local_notifications_linux 8.0.2 (9.0.0 available)
+  flutter_local_notifications_platform_interface 12.2.0 (13.0.0 available)
+  flutter_local_notifications_web 1.0.0 (2.1.1 available)
+  flutter_local_notifications_windows 3.1.1 (4.1.0 available)
+  google_mobile_ads 7.0.0 (9.3.0 available)
+  in_app_update 4.2.5 (5.0.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  petitparser 7.1.0 (7.3.0 available)
+  test_api 0.7.12 (0.7.16 available)
+  xml 7.1.0 (7.2.0 available)
+Got dependencies!
+12 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleDebug'...                          
+Loading package information...                                                  
+Loading local repository...                                                     
+[                                       ] 3% Loading local repository...        
+[                                       ] 3% Fetch remote repository...         
+[=                                      ] 3% Fetch remote repository...         
+[=                                      ] 4% Fetch remote repository...         
+[=                                      ] 5% Fetch remote repository...         
+[==                                     ] 5% Fetch remote repository...         
+[==                                     ] 6% Fetch remote repository...         
+[==                                     ] 7% Fetch remote repository...         
+[==                                     ] 7% Computing updates...               
+[===                                    ] 8% Computing updates...               
+[===                                    ] 10% Computing updates...              
+[===                                    ] 10% Installing NDK (Side by side) 28.2
+[===                                    ] 10% Downloading android-ndk-r28c-linux
+[====                                   ] 10% Downloading android-ndk-r28c-linux
+[====                                   ] 11% Downloading android-ndk-r28c-linux
+[====                                   ] 12% Downloading android-ndk-r28c-linux
+[=====                                  ] 13% Downloading android-ndk-r28c-linux
+[=====                                  ] 14% Downloading android-ndk-r28c-linux
+[=====                                  ] 15% Downloading android-ndk-r28c-linux
+[======                                 ] 15% Downloading android-ndk-r28c-linux
+[======                                 ] 16% Downloading android-ndk-r28c-linux
+[======                                 ] 17% Downloading android-ndk-r28c-linux
+[=======                                ] 18% Downloading android-ndk-r28c-linux
+[=======                                ] 19% Downloading android-ndk-r28c-linux
+[=======                                ] 20% Downloading android-ndk-r28c-linux
+[========                               ] 20% Downloading android-ndk-r28c-linux
+[========                               ] 21% Downloading android-ndk-r28c-linux
+[========                               ] 22% Downloading android-ndk-r28c-linux
+[=========                              ] 23% Downloading android-ndk-r28c-linux
+[=========                              ] 24% Downloading android-ndk-r28c-linux
+[=========                              ] 25% Downloading android-ndk-r28c-linux
+[==========                             ] 25% Downloading android-ndk-r28c-linux
+[==========                             ] 26% Downloading android-ndk-r28c-linux
+[==========                             ] 27% Downloading android-ndk-r28c-linux
+[===========                            ] 28% Downloading android-ndk-r28c-linux
+[===========                            ] 29% Downloading android-ndk-r28c-linux
+[===========                            ] 30% Downloading android-ndk-r28c-linux
+[============                           ] 30% Downloading android-ndk-r28c-linux
+[============                           ] 31% Downloading android-ndk-r28c-linux
+[============                           ] 32% Downloading android-ndk-r28c-linux
+[============                           ] 33% Downloading android-ndk-r28c-linux
+[============                           ] 33% Unzipping...                      
+[============                           ] 33% Unzipping... android-ndk-r28c/    
+[============                           ] 33% Unzipping... android-ndk-r28c/READ
+[=============                          ] 33% Unzipping... android-ndk-r28c/READ
+[=============                          ] 33% Unzipping... android-ndk-r28c/meta
+[=============                          ] 33% Unzipping... android-ndk-r28c/shad
+[=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+[=============                          ] 33% Unzipping... android-ndk-r28c/wrap
+[=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+[=============                          ] 33% Unzipping... android-ndk-r28c/tool
+[=============                          ] 34% Unzipping... android-ndk-r28c/tool
+[=============                          ] 35% Unzipping... android-ndk-r28c/tool
+[==============                         ] 35% Unzipping... android-ndk-r28c/tool
+[==============                         ] 36% Unzipping... android-ndk-r28c/tool
+[==============                         ] 37% Unzipping... android-ndk-r28c/tool
+[===============                        ] 38% Unzipping... android-ndk-r28c/tool
+[===============                        ] 39% Unzipping... android-ndk-r28c/tool
+[===============                        ] 40% Unzipping... android-ndk-r28c/tool
+[================                       ] 40% Unzipping... android-ndk-r28c/tool
+[================                       ] 41% Unzipping... android-ndk-r28c/tool
+[================                       ] 42% Unzipping... android-ndk-r28c/tool
+[=================                      ] 43% Unzipping... android-ndk-r28c/tool
+[=================                      ] 44% Unzipping... android-ndk-r28c/tool
+[=================                      ] 45% Unzipping... android-ndk-r28c/tool
+[==================                     ] 45% Unzipping... android-ndk-r28c/tool
+[==================                     ] 46% Unzipping... android-ndk-r28c/tool
+[==================                     ] 47% Unzipping... android-ndk-r28c/tool
+[===================                    ] 48% Unzipping... android-ndk-r28c/tool
+[===================                    ] 49% Unzipping... android-ndk-r28c/tool
+[===================                    ] 50% Unzipping... android-ndk-r28c/tool
+[====================                   ] 50% Unzipping... android-ndk-r28c/tool
+[====================                   ] 51% Unzipping... android-ndk-r28c/tool
+[====================                   ] 52% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 53% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 54% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 54% Unzipping... android-ndk-r28c/buil
+[=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+[=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+[=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+[=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+[=====================                  ] 54% Unzipping... android-ndk-r28c/pyth
+[=====================                  ] 54% Unzipping... android-ndk-r28c/preb
+[=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+[=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+[=====================                  ] 54% Unzipping... android-ndk-r28c/simp
+[=====================                  ] 55% Unzipping... android-ndk-r28c/simp
+[=====================                  ] 55% Unzipping... android-ndk-r28c/CHAN
+[=======================================] 100% Unzipping... android-ndk-r28c/CHA
+
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): in_app_review, in_app_update, workmanager_android
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Note: /home/runner/.pub-cache/hosted/pub.dev/google_mobile_ads-7.0.0/android/src/main/java/io/flutter/plugins/googlemobileads/FlutterMobileAdsWrapper.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Checking the license for package CMake 3.22.1 in /usr/local/lib/android/sdk/licenses
+License for package CMake 3.22.1 accepted.
+Preparing "Install CMake 3.22.1 v.3.22.1".
+"Install CMake 3.22.1 v.3.22.1" ready.
+Installing CMake 3.22.1 in /usr/local/lib/android/sdk/cmake/3.22.1
+"Install CMake 3.22.1 v.3.22.1" complete.
+"Install CMake 3.22.1 v.3.22.1" finished.
+Running Gradle task 'assembleDebug'...                            375.0s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...          801ms
+D/FlutterRenderer( 8569): Width is zero. 0,0
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+I/Choreographer( 8569): Skipped 69 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:32873/4-_y4MLjLQ4=/
+VMServiceFlutterDriver: Isolate found with number: 7600959093053055
+VMServiceFlutterDriver: Isolate 7600959093053055 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 8569): 00:00 +0: screens render with live prices
+VMServiceFlutterDriver: Connected to Flutter application.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+I/UserMessagingPlatform( 8569): Use new ConsentDebugSettings.Builder().addTestDeviceHashedId("B3EEABB8EE11C2BE770B684D95219ECB") to set this as a debug device.
+D/ProfileInstaller( 8569): Installing profile for com.goldprices.today
+D/UserMessagingPlatform( 8569): Stored info not exists: IABTCF_TCString
+D/UserMessagingPlatform( 8569): Stored info not exists: IABGPP_HDR_GppString
+D/UserMessagingPlatform( 8569): Stored info not exists: IABGPP_GppSID
+D/UserMessagingPlatform( 8569): Stored info not exists: IABUSPrivacy_String
+I/WebViewFactory( 8569): Loading com.google.android.webview version 113.0.5672.136 (code 567263637)
+W/ziparchive( 8569): Unable to open '/data/app/~~mI2fvxA8O0nX4XQEE6wEGA==/com.google.android.trichromelibrary_567263637-6zVlYxpf1atEtA4euDDfXw==/TrichromeLibrary.dm': No such file or directory
+W/ziparchive( 8569): Unable to open '/data/app/~~mI2fvxA8O0nX4XQEE6wEGA==/com.google.android.trichromelibrary_567263637-6zVlYxpf1atEtA4euDDfXw==/TrichromeLibrary.dm': No such file or directory
+W/oldprices.today( 8569): Entry not found
+D/nativeloader( 8569): Configuring clns-7 for other apk /data/app/~~mI2fvxA8O0nX4XQEE6wEGA==/com.google.android.trichromelibrary_567263637-6zVlYxpf1atEtA4euDDfXw==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~DtBO3YCiqxG_yAoi7p72nQ==/com.google.android.webview-_PjJURlwEXKMuGDNoaQFZQ==/lib/x86_64:/data/app/~~DtBO3YCiqxG_yAoi7p72nQ==/com.google.android.webview-_PjJURlwEXKMuGDNoaQFZQ==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~mI2fvxA8O0nX4XQEE6wEGA==/com.google.android.trichromelibrary_567263637-6zVlYxpf1atEtA4euDDfXw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+D/nativeloader( 8569): Configuring clns-8 for other apk /data/app/~~DtBO3YCiqxG_yAoi7p72nQ==/com.google.android.webview-_PjJURlwEXKMuGDNoaQFZQ==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~DtBO3YCiqxG_yAoi7p72nQ==/com.google.android.webview-_PjJURlwEXKMuGDNoaQFZQ==/lib/x86_64:/data/app/~~DtBO3YCiqxG_yAoi7p72nQ==/com.google.android.webview-_PjJURlwEXKMuGDNoaQFZQ==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~mI2fvxA8O0nX4XQEE6wEGA==/com.google.android.trichromelibrary_567263637-6zVlYxpf1atEtA4euDDfXw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+I/oldprices.today( 8569): Waiting for a blocking GC ClassLinker
+I/oldprices.today( 8569): WaitForGcToComplete blocked ClassLinker on NativeAlloc for 5.318ms
+W/oldprices.today( 8569): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+W/oldprices.today( 8569): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+W/oldprices.today( 8569): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+W/oldprices.today( 8569): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+W/oldprices.today( 8569): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+I/cr_WVCFactoryProvider( 8569): Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+I/cr_VariationsUtils( 8569): Failed reading seed file "/data/user/0/com.goldprices.today/app_webview/variations_seed_new"
+I/cr_VariationsUtils( 8569): Failed reading seed file "/data/user/0/com.goldprices.today/app_webview/variations_seed"
+I/cr_VariationsUtils( 8569): Requesting new seed from IVariationsSeedServer
+I/PlayCore( 8569): UID: [10192]  PID: [8569] AppUpdateService : requestUpdateInfo(com.goldprices.today)
+I/PlayCore( 8569): UID: [10192]  PID: [8569] AppUpdateService : Initiate binding to the service.
+I/PlayCore( 8569): UID: [10192]  PID: [8569] AppUpdateService : Failed to bind to the service.
+I/cr_LibraryLoader( 8569): Successfully loaded native library
+I/cr_CachingUmaRecorder( 8569): Flushed 8 samples from 8 histograms.
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 183155436; UID 10192; state: ENABLED
+D/AutofillManager( 8569): Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 214741472; UID 10192; state: ENABLED
+D/TrafficStats( 8569): tagSocket(149) with statsTag=0xffffffff, statsUid=-1
+D/EGL_emulation( 8569): app_time_stats: avg=1816.27ms min=290.30ms max=3342.23ms count=2
+I/flutter ( 8569): update: PlatformException(TASK_FAILURE, Failed to bind to the service., null, null)
+W/UserMessagingPlatform( 8569): Metrics reporting URL is not set yet.
+W/UserMessagingPlatform( 8569): Publisher misconfiguration: Failed to read publisher's account configuration; no form(s) configured for the input app ID. Verify that you have configured one or more forms for this application and try again. Received app ID: `ca-app-pub-1982414703735990~9872307817`.
+D/EGL_emulation( 8569): app_time_stats: avg=208.78ms min=104.57ms max=452.68ms count=6
+W/ziparchive( 8569): Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+W/ziparchive( 8569): Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 171228096; UID 10192; state: ENABLED
+W/cr_media( 8569): BLUETOOTH_CONNECT permission is missing.
+W/cr_media( 8569): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+I/oldprices.today( 8569): Background concurrent copying GC freed 7420(784KB) AllocSpace objects, 18(936KB) LOS objects, 49% free, 4979KB/9959KB, paused 44us,13us total 195.306ms
+D/EGL_emulation( 8569): app_time_stats: avg=176.25ms min=99.79ms max=326.22ms count=6
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 236825255; UID 10192; state: ENABLED
+D/EGL_emulation( 8569): app_time_stats: avg=1797.27ms min=1797.27ms max=1797.27ms count=1
+I/Ads     ( 8569): JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1123)
+I/chromium( 8569): [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+I/Ads     ( 8569): This request is sent from a test device.
+D/GASS    ( 8569): Clearcut logging disabled
+W/ziparchive( 8569): Unable to open '/data/user/0/com.goldprices.today/cache/1761777210094.dm': No such file or directory
+D/zzbak   ( 8569): File /data/user/0/com.goldprices.today/cache/1761777210094.dex not found. No need for deletion
+D/GASS    ( 8569): Clearcut logging disabled
+W/ziparchive( 8569): Unable to open '/data/user/0/com.goldprices.today/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.dm': No such file or directory
+I/oldprices.today( 8569): Waiting for a blocking GC ClassLinker
+I/oldprices.today( 8569): Background young concurrent copying GC freed 35977(2203KB) AllocSpace objects, 22(2324KB) LOS objects, 30% free, 6897KB/9959KB, paused 5.108ms,35us total 234.745ms
+I/oldprices.today( 8569): WaitForGcToComplete blocked ClassLinker on Background for 44.718ms
+D/EGL_emulation( 8569): app_time_stats: avg=174.38ms min=110.25ms max=450.26ms count=7
+W/oldprices.today( 8569): Verification of void com.google.android.gms.internal.ads.zzeew.<init>(android.content.Context) took 139.673ms (157.51 bytecodes/s) (2096B approximate peak alloc)
+W/Ads     ( 8569): Invoke Firebase method getInstance error.
+W/Ads     ( 8569): The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+W/Ads     ( 8569): Not retrying to fetch app settings
+W/GooglePlayServicesUtil( 8569): Google Play services out of date for com.goldprices.today.  Requires 250934000 but found 231818047
+I/Ads     ( 8569): This request is sent from a test device.
+D/nativeloader( 8569): Configuring clns-9 for other apk . target_sdk_version=36, uses_libraries=ALL, library_path=, permitted_path=/data:/mnt/expand
+W/pool-9-thread-3( 8569): type=1400 audit(0.0:60): avc:  granted  { execute } for  path="/data/data/com.goldprices.today/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.jar" dev="dm-40" ino=344256 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c192,c256,c512,c768 tclass=file app=com.goldprices.today
+W/Ads     ( 8569): Not retrying to fetch app settings
+W/GooglePlayServicesUtil( 8569): Google Play services out of date for com.goldprices.today.  Requires 250934000 but found 231818047
+I/Ads     ( 8569): JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1116)
+I/chromium( 8569): [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+I/Ads     ( 8569): Received log message: <Google:HTML> You are currently using version 254715000.254715000.0 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+I/Ads     ( 8569): SDK version: afma-sdk-a-v254715000.254715000.0
+I/Ads     ( 8569): HTTP timeout: 60000 milliseconds.
+D/TrafficStats( 8569): tagSocket(273) with statsTag=0xffffffff, statsUid=-1
+I/Ads     ( 8569): SDK version: afma-sdk-a-v254715000.254715000.0
+I/Ads     ( 8569): HTTP timeout: 60000 milliseconds.
+D/TrafficStats( 8569): tagSocket(287) with statsTag=0xffffffff, statsUid=-1
+D/EGL_emulation( 8569): app_time_stats: avg=111.27ms min=93.11ms max=129.11ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=444.11ms min=110.69ms max=1406.02ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=1201.41ms min=1201.41ms max=1201.41ms count=1
+I/Ads     ( 8569): JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1123)
+I/chromium( 8569): [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 210923482; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 247079863; UID 10192; state: ENABLED
+D/TrafficStats( 8569): tagSocket(300) with statsTag=0xffffffff, statsUid=-1
+D/TrafficStats( 8569): tagSocket(306) with statsTag=0xffffffff, statsUid=-1
+I/flutter ( 8569): GOLD: xau=3590.959961 sar24=432.944840733358 change=1.5173717491337029 hist=365
+I/PlatformViewsChannel( 8569): Using legacy platform view rendering strategy.
+I/PlatformViewsController( 8569): Hosting view in view hierarchy for platform view: 0
+I/PlatformViewsController( 8569): PlatformView is using SurfaceProducer backend
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=6586.96ms min=6586.96ms max=6586.96ms count=1
+I/Choreographer( 8569): Skipped 60 frames!  The application may be doing too much work on its main thread.
+D/EGL_emulation( 8569): app_time_stats: avg=526.42ms min=73.36ms max=979.49ms count=2
+I/OpenGLRenderer( 8569): Davey! duration=1089ms; Flags=0, FrameTimelineVsyncId=7794, IntendedVsync=441189394388, Vsync=442189394348, InputEventId=0, HandleInputStart=442200475507, AnimationStart=442200480225, PerformTraversalsStart=442205570945, DrawStart=442210518448, FrameDeadline=442256061012, FrameInterval=442199818522, FrameStartTime=16666666, SyncQueued=442229375406, SyncStart=442256833370, IssueDrawCommandsStart=442257286632, SwapBuffers=442260187446, FrameCompleted=442306254758, DequeueBufferDuration=8905, QueueBufferDuration=289071, GpuCompleted=442306254758, SwapBuffersCompleted=442301645712, DisplayPresentTime=0, CommandSubmissionCompleted=442260187446, 
+D/TrafficStats( 8569): tagSocket(322) with statsTag=0xffffffff, statsUid=-1
+D/EGL_emulation( 8569): app_time_stats: avg=683.88ms min=55.81ms max=1019.97ms count=3
+I/Choreographer( 8569): Skipped 43 frames!  The application may be doing too much work on its main thread.
+I/OpenGLRenderer( 8569): Davey! duration=1050ms; Flags=0, FrameTimelineVsyncId=7816, IntendedVsync=442222727680, Vsync=442506061002, InputEventId=0, HandleInputStart=442522355773, AnimationStart=442522359024, PerformTraversalsStart=442523092955, DrawStart=442523301088, FrameDeadline=442339394342, FrameInterval=442522155110, FrameStartTime=16666666, SyncQueued=443215218500, SyncStart=443232196726, IssueDrawCommandsStart=443232270172, SwapBuffers=443233748122, FrameCompleted=443289745266, DequeueBufferDuration=3763, QueueBufferDuration=287684, GpuCompleted=443289745266, SwapBuffersCompleted=443276502143, DisplayPresentTime=72057628414509170, CommandSubmissionCompleted=443233748122, 
+D/EGL_emulation( 8569): app_time_stats: avg=379.81ms min=67.02ms max=2479.14ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=611.53ms min=248.19ms max=974.86ms count=2
+D/EGL_emulation( 8569): app_time_stats: avg=166.13ms min=45.23ms max=298.63ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=116.93ms min=115.21ms max=121.75ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=485.37ms min=87.42ms max=1488.57ms count=5
+D/EGL_emulation( 8569): app_time_stats: avg=539.83ms min=132.31ms max=1437.43ms count=4
+I/oldprices.today( 8569): NativeAlloc concurrent copying GC freed 31252(1717KB) AllocSpace objects, 16(3016KB) LOS objects, 49% free, 7663KB/14MB, paused 74us,53us total 142.491ms
+D/EGL_emulation( 8569): app_time_stats: avg=798.08ms min=307.47ms max=1288.69ms count=2
+D/EGL_emulation( 8569): app_time_stats: avg=101.17ms min=51.05ms max=127.81ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=152.85ms min=112.27ms max=360.77ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=99.30ms min=60.43ms max=127.83ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=608.80ms min=42.69ms max=4147.36ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=609.43ms min=64.89ms max=4123.96ms count=8
+I/ImeTracker( 8569): com.goldprices.today:df8e75b8: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/EGL_emulation( 8569): app_time_stats: avg=311.43ms min=173.15ms max=606.46ms count=4
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F....ID 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 8569): com.goldprices.today:8168eba6: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F....ID 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/EGL_emulation( 8569): app_time_stats: avg=143.39ms min=72.45ms max=349.16ms count=8
+I/AssistStructure( 8569): Flattened final assist data: 472 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 8569): app_time_stats: avg=168.59ms min=87.02ms max=268.74ms count=6
+D/InsetsController( 8569): show(ime(), fromIme=true)
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+I/ImeTracker( 8569): com.goldprices.today:8168eba6: onShown
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=179.04ms min=70.00ms max=366.22ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=2039.53ms min=2039.53ms max=2039.53ms count=1
+I/ImeTracker( 8569): com.goldprices.today:5be6c448: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+D/EGL_emulation( 8569): app_time_stats: avg=264.85ms min=127.13ms max=548.20ms count=4
+W/WindowOnBackDispatcher( 8569): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@181090597 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@9096ff0
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+I/ImeTracker( 8569): com.goldprices.today:35d9b82f: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 8569): com.goldprices.today:5be6c448: onHidden
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=470.29ms min=227.10ms max=820.88ms count=3
+I/PlatformViewsChannel( 8569): Using legacy platform view rendering strategy.
+I/PlatformViewsController( 8569): Hosting view in view hierarchy for platform view: 1
+I/PlatformViewsController( 8569): PlatformView is using SurfaceProducer backend
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/EGL_emulation( 8569): app_time_stats: avg=255.94ms min=98.61ms max=390.60ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=328.10ms min=54.93ms max=644.93ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=369.29ms min=202.69ms max=576.55ms count=3
+D/EGL_emulation( 8569): app_time_stats: avg=243.18ms min=36.56ms max=530.94ms count=5
+D/EGL_emulation( 8569): app_time_stats: avg=145.70ms min=64.62ms max=296.90ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=148.50ms min=68.15ms max=287.02ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=91.21ms min=39.46ms max=134.12ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=112.11ms min=73.23ms max=149.16ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=576.05ms min=39.47ms max=3014.07ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=1529.50ms min=153.68ms max=2905.32ms count=2
+D/EGL_emulation( 8569): app_time_stats: avg=262.78ms min=107.92ms max=910.51ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=100.01ms min=54.48ms max=117.57ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=101.59ms min=59.63ms max=126.57ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=115.85ms min=100.23ms max=132.15ms count=9
+I/ImeTracker( 8569): com.goldprices.today:7fb04215: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 8569): com.goldprices.today:d191f43d: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.goldprices.today>
+I/AssistStructure( 8569): Flattened final assist data: 472 bytes, containing 1 windows, 3 views
+D/InsetsController( 8569): show(ime(), fromIme=true)
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=506.95ms min=63.01ms max=4286.64ms count=10
+I/ImeTracker( 8569): com.goldprices.today:d191f43d: onShown
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=509.18ms min=75.80ms max=4278.32ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=171.49ms min=72.45ms max=388.05ms count=7
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.goldprices.today>
+D/EGL_emulation( 8569): app_time_stats: avg=133.76ms min=55.71ms max=310.18ms count=8
+I/ImeTracker( 8569): com.goldprices.today:96df12ca: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+W/WindowOnBackDispatcher( 8569): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@181090597 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@6c3839d
+D/EGL_emulation( 8569): app_time_stats: avg=492.14ms min=149.01ms max=1462.73ms count=4
+I/ImeTracker( 8569): com.goldprices.today:7223692f: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 8569): com.goldprices.today:96df12ca: onHidden
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=148.25ms min=113.03ms max=303.73ms count=7
+I/PlatformViewsChannel( 8569): Using legacy platform view rendering strategy.
+I/PlatformViewsController( 8569): Hosting view in view hierarchy for platform view: 2
+I/PlatformViewsController( 8569): PlatformView is using SurfaceProducer backend
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/EGL_emulation( 8569): app_time_stats: avg=266.38ms min=171.23ms max=379.53ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=151.87ms min=82.75ms max=257.92ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=394.73ms min=131.40ms max=1000.31ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=534.86ms min=100.31ms max=969.40ms count=2
+D/EGL_emulation( 8569): app_time_stats: avg=141.98ms min=111.33ms max=267.17ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=140.31ms min=38.52ms max=423.15ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=134.55ms min=68.91ms max=375.90ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=283.02ms min=71.57ms max=829.41ms count=6
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=203.37ms min=46.85ms max=644.53ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=190.04ms min=72.06ms max=640.78ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=154.28ms min=113.91ms max=251.45ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=103.15ms min=57.31ms max=127.08ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=124.85ms min=95.76ms max=218.80ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=3423.98ms min=3423.98ms max=3423.98ms count=1
+D/EGL_emulation( 8569): app_time_stats: avg=3387.10ms min=3387.10ms max=3387.10ms count=1
+I/oldprices.today( 8569): NativeAlloc concurrent copying GC freed 41138(1863KB) AllocSpace objects, 38(3516KB) LOS objects, 49% free, 7749KB/15MB, paused 41us,51us total 210.820ms
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.goldprices.today>
+D/EGL_emulation( 8569): app_time_stats: avg=291.81ms min=109.59ms max=1054.52ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=104.76ms min=41.90ms max=183.53ms count=10
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.goldprices.today>
+D/EGL_emulation( 8569): app_time_stats: avg=116.89ms min=113.07ms max=120.31ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=116.28ms min=111.27ms max=123.38ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=555.68ms min=61.67ms max=4267.27ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=555.14ms min=74.16ms max=4236.74ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=155.54ms min=111.66ms max=220.31ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=151.58ms min=65.57ms max=571.23ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=191.98ms min=82.86ms max=575.66ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=91.16ms min=42.59ms max=121.25ms count=12
+D/EGL_emulation( 8569): app_time_stats: avg=116.14ms min=106.42ms max=122.62ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=2956.34ms min=2956.34ms max=2956.34ms count=1
+I/oldprices.today( 8569): NativeAlloc concurrent copying GC freed 21765(774KB) AllocSpace objects, 16(2276KB) LOS objects, 49% free, 7730KB/15MB, paused 340us,34us total 130.088ms
+D/EGL_emulation( 8569): app_time_stats: avg=499.90ms min=40.34ms max=4138.87ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=350.28ms min=118.69ms max=803.45ms count=3
+D/EGL_emulation( 8569): app_time_stats: avg=172.55ms min=70.76ms max=529.83ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=122.85ms min=62.29ms max=310.44ms count=9
+I/ImeTracker( 8569): com.goldprices.today:381d2691: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 8569): com.goldprices.today:9cc96709: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 8569): Flattened final assist data: 384 bytes, containing 1 windows, 3 views
+D/InsetsController( 8569): show(ime(), fromIme=true)
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+I/ImeTracker( 8569): com.goldprices.today:9cc96709: onShown
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=539.40ms min=111.34ms max=1778.74ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=154.37ms min=55.98ms max=550.74ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=326.22ms min=51.81ms max=2068.72ms count=9
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+W/FrameTracker( 8569): Missed App frame:UNKNOWN: 74, 25873, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@com.goldprices.today>
+W/FrameTracker( 8569): Missed SF frame:UNKNOWN: 74, 25873, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@com.goldprices.today>
+I/ImeTracker( 8569): com.goldprices.today:996c84f7: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 8569): com.goldprices.today:68f400bf: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 8569): Flattened final assist data: 384 bytes, containing 1 windows, 3 views
+D/InsetsController( 8569): show(ime(), fromIme=true)
+I/ImeTracker( 8569): com.goldprices.today:996c84f7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InsetsController( 8569): show(ime(), fromIme=true)
+I/ImeTracker( 8569): com.goldprices.today:68f400bf: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/EGL_emulation( 8569): app_time_stats: avg=136.92ms min=32.12ms max=256.97ms count=8
+E/AccessibilityBridge( 8569): Scroll index is out of bounds.
+D/EGL_emulation( 8569): app_time_stats: avg=105.03ms min=23.24ms max=323.22ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=117.01ms min=112.82ms max=119.78ms count=9
+I/ImeTracker( 8569): com.goldprices.today:d988ce1d: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+W/WindowOnBackDispatcher( 8569): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@181090597 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@9ffbf43
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=935.74ms min=82.21ms max=3052.40ms count=4
+I/ImeTracker( 8569): com.goldprices.today:81e3c68c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 8569): com.goldprices.today:d988ce1d: onHidden
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+E/AccessibilityBridge( 8569): Scroll index is out of bounds.
+I/PlatformViewsChannel( 8569): Using legacy platform view rendering strategy.
+I/PlatformViewsController( 8569): Hosting view in view hierarchy for platform view: 3
+I/PlatformViewsController( 8569): PlatformView is using SurfaceProducer backend
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/EGL_emulation( 8569): app_time_stats: avg=222.17ms min=115.22ms max=324.19ms count=5
+D/EGL_emulation( 8569): app_time_stats: avg=389.01ms min=52.38ms max=1169.30ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=315.56ms min=64.62ms max=1158.60ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=113.09ms min=48.33ms max=154.44ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=365.98ms min=174.19ms max=716.98ms count=3
+D/EGL_emulation( 8569): app_time_stats: avg=289.03ms min=73.19ms max=1253.99ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=252.03ms min=57.64ms max=1177.80ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=141.16ms min=55.16ms max=303.85ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=130.70ms min=89.51ms max=235.24ms count=8
+I/ImeTracker( 8569): com.goldprices.today:63b3675e: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 8569): com.goldprices.today:7be3954: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 8569): Flattened final assist data: 384 bytes, containing 1 windows, 3 views
+I/ImeTracker( 8569): com.goldprices.today:203e711c: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 8569): com.goldprices.today:8d752119: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InsetsController( 8569): show(ime(), fromIme=true)
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=243.49ms min=59.37ms max=1320.63ms count=9
+I/ImeTracker( 8569): com.goldprices.today:7be3954: onShown
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=270.28ms min=39.78ms max=1612.58ms count=9
+D/InsetsController( 8569): show(ime(), fromIme=true)
+I/ImeTracker( 8569): com.goldprices.today:203e711c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InsetsController( 8569): show(ime(), fromIme=true)
+I/ImeTracker( 8569): com.goldprices.today:8d752119: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/EGL_emulation( 8569): app_time_stats: avg=166.26ms min=46.78ms max=292.14ms count=7
+I/ImeTracker( 8569): com.goldprices.today:f49078be: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+W/WindowOnBackDispatcher( 8569): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@181090597 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@cf08bb2
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+I/ImeTracker( 8569): com.goldprices.today:6854d167: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 8569): com.goldprices.today:f49078be: onHidden
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+I/PlatformViewsChannel( 8569): Using legacy platform view rendering strategy.
+I/PlatformViewsController( 8569): Hosting view in view hierarchy for platform view: 4
+I/PlatformViewsController( 8569): PlatformView is using SurfaceProducer backend
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/EGL_emulation( 8569): app_time_stats: avg=182.52ms min=56.58ms max=318.04ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=206.47ms min=127.65ms max=313.48ms count=5
+D/EGL_emulation( 8569): app_time_stats: avg=113.48ms min=96.11ms max=119.10ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=387.31ms min=36.09ms max=1181.76ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=383.56ms min=53.10ms max=1158.37ms count=4
+E/AccessibilityBridge( 8569): Scroll index is out of bounds.
+D/EGL_emulation( 8569): app_time_stats: avg=387.07ms min=337.87ms max=483.08ms count=3
+D/EGL_emulation( 8569): app_time_stats: avg=140.80ms min=37.45ms max=280.74ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=141.03ms min=58.75ms max=277.83ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=100.33ms min=32.90ms max=148.99ms count=10
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.goldprices.today>
+D/EGL_emulation( 8569): app_time_stats: avg=1699.90ms min=1699.90ms max=1699.90ms count=1
+I/oldprices.today( 8569): NativeAlloc concurrent copying GC freed 61787(2541KB) AllocSpace objects, 16(2120KB) LOS objects, 49% free, 7759KB/15MB, paused 3.608ms,26us total 120.297ms
+D/EGL_emulation( 8569): app_time_stats: avg=184.53ms min=113.73ms max=584.32ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=95.61ms min=30.67ms max=117.44ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=3966.28ms min=3966.28ms max=3966.28ms count=1
+D/EGL_emulation( 8569): app_time_stats: avg=2253.78ms min=2253.78ms max=2253.78ms count=1
+D/EGL_emulation( 8569): app_time_stats: avg=230.07ms min=114.40ms max=748.71ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=100.59ms min=52.39ms max=123.66ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=270.73ms min=69.10ms max=1906.51ms count=10
+I/oldprices.today( 8569): NativeAlloc concurrent copying GC freed 13198(545KB) AllocSpace objects, 16(2180KB) LOS objects, 49% free, 7696KB/15MB, paused 586us,26us total 129.334ms
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.goldprices.today>
+I/ImeTracker( 8569): com.goldprices.today:5c9f854e: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 8569): com.goldprices.today:5e25345d: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 8569): showSoftInput() view=io.flutter.embedding.android.FlutterView{9bcaca3 VFE...... .F...... 0,0-1080,2400 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InsetsController( 8569): show(ime(), fromIme=true)
+D/InsetsController( 8569): show(ime(), fromIme=true)
+I/ImeTracker( 8569): com.goldprices.today:5e25345d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/EGL_emulation( 8569): app_time_stats: avg=170.61ms min=115.20ms max=384.92ms count=7
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+I/ImeTracker( 8569): com.goldprices.today:5c9f854e: onShown
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=341.25ms min=37.85ms max=2636.75ms count=10
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.goldprices.today>
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 194532703; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 253665015; UID 10192; state: ENABLED
+D/WM-SystemJobScheduler( 8569): Scheduling work ID d5067651-ef79-495f-92b2-3908e818035dJob ID 0
+I/ImeTracker( 8569): com.goldprices.today:df660825: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+D/WM-GreedyScheduler( 8569): Starting tracking for d5067651-ef79-495f-92b2-3908e818035d
+W/WindowOnBackDispatcher( 8569): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@181090597 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@4e99a58
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/WM-WorkConstraintsTrack( 8569): NetworkRequestConstraintController register shared callback
+D/WM-SystemJobService( 8569): onStartJob for WorkGenerationalId(workSpecId=d5067651-ef79-495f-92b2-3908e818035d, generation=0)
+I/ImeTracker( 8569): com.goldprices.today:4c101e0a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+D/WM-PackageManagerHelper( 8569): androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+I/ImeTracker( 8569): com.goldprices.today:df660825: onHidden
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/WM-WorkConstraintsTrack( 8569): NetworkRequestConstraintController onCapabilitiesChanged callback
+D/EGL_emulation( 8569): app_time_stats: avg=379.53ms min=111.85ms max=617.03ms count=4
+D/WM-WorkConstraintsTrack( 8569): Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+D/WM-WorkConstraintsTrack( 8569): NetworkRequestConstraintController onBlockedStatusChanged callback false
+D/EGL_emulation( 8569): app_time_stats: avg=148.21ms min=42.82ms max=277.94ms count=7
+D/WM-Processor( 8569): Processor: processing WorkGenerationalId(workSpecId=d5067651-ef79-495f-92b2-3908e818035d, generation=0)
+D/CompatibilityChangeReporter( 8569): Compat change id reported: 263076149; UID 10192; state: ENABLED
+D/WM-GreedyScheduler( 8569): Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=d5067651-ef79-495f-92b2-3908e818035d, generation=0)
+I/PlatformViewsChannel( 8569): Using legacy platform view rendering strategy.
+D/WM-Processor( 8569): Work WorkGenerationalId(workSpecId=d5067651-ef79-495f-92b2-3908e818035d, generation=0) is already enqueued for processing
+I/PlatformViewsController( 8569): Hosting view in view hierarchy for platform view: 5
+I/PlatformViewsController( 8569): PlatformView is using SurfaceProducer backend
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+D/WM-WorkerWrapper( 8569): Starting work for dev.fluttercommunity.workmanager.BackgroundWorker
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+E/OpenGLRenderer( 8569): Unable to match the desired swap behavior.
+I/flutter ( 8569): [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+I/Choreographer( 8569): Skipped 39 frames!  The application may be doing too much work on its main thread.
+D/EGL_emulation( 8569): app_time_stats: avg=414.21ms min=123.55ms max=730.01ms count=3
+D/EGL_emulation( 8569): app_time_stats: avg=449.24ms min=72.81ms max=1007.58ms count=3
+I/OpenGLRenderer( 8569): Davey! duration=742ms; Flags=0, FrameTimelineVsyncId=33609, IntendedVsync=510039391634, Vsync=510689391608, InputEventId=0, HandleInputStart=510705077228, AnimationStart=510705080962, PerformTraversalsStart=510707118507, DrawStart=510707407980, FrameDeadline=510156058296, FrameInterval=510704592512, FrameStartTime=16666666, SyncQueued=510710356684, SyncStart=511051389545, IssueDrawCommandsStart=511052149722, SwapBuffers=511074095430, FrameCompleted=511122994795, DequeueBufferDuration=3935, QueueBufferDuration=335367, GpuCompleted=511122994795, SwapBuffersCompleted=511119247069, DisplayPresentTime=0, CommandSubmissionCompleted=511074095430, 
+I/Ads     ( 8569): This request is sent from a test device.
+W/GooglePlayServicesUtil( 8569): Google Play services out of date for com.goldprices.today.  Requires 250934000 but found 231818047
+I/Choreographer( 8569): Skipped 31 frames!  The application may be doing too much work on its main thread.
+I/Ads     ( 8569): Received log message: <Google:HTML> You are currently using version 254715000.254715000.0 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+I/Ads     ( 8569): SDK version: afma-sdk-a-v254715000.254715000.0
+I/Ads     ( 8569): HTTP timeout: 60000 milliseconds.
+D/EGL_emulation( 8569): app_time_stats: avg=205.57ms min=137.12ms max=287.09ms count=5
+D/EGL_emulation( 8569): app_time_stats: avg=291.46ms min=46.11ms max=971.55ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=172.80ms min=75.94ms max=532.92ms count=6
+I/Choreographer( 8569): Skipped 55 frames!  The application may be doing too much work on its main thread.
+D/EGL_emulation( 8569): app_time_stats: avg=446.54ms min=154.63ms max=1022.10ms count=3
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/EGL_emulation( 8569): app_time_stats: avg=559.99ms min=40.38ms max=1523.37ms count=3
+D/EGL_emulation( 8569): app_time_stats: avg=563.80ms min=57.82ms max=1498.68ms count=3
+D/FlutterJNI( 8569): Sending viewport metrics to the engine.
+D/TrafficStats( 8569): tagSocket(304) with statsTag=0xffffffff, statsUid=-1
+D/EGL_emulation( 8569): app_time_stats: avg=219.43ms min=117.91ms max=333.01ms count=5
+D/EGL_emulation( 8569): app_time_stats: avg=253.91ms min=175.08ms max=335.51ms count=4
+D/EGL_emulation( 8569): app_time_stats: avg=253.17ms min=178.49ms max=324.65ms count=4
+I/WM-WorkerWrapper( 8569): Worker result SUCCESS for Work [ id=d5067651-ef79-495f-92b2-3908e818035d, tags={ dev.fluttercommunity.workmanager.BackgroundWorker } ]
+D/WM-Processor( 8569): Processor d5067651-ef79-495f-92b2-3908e818035d executed; reschedule = false
+D/WM-GreedyScheduler( 8569): Stopping tracking for WorkGenerationalId(workSpecId=d5067651-ef79-495f-92b2-3908e818035d, generation=0)
+D/WM-SystemJobService( 8569): d5067651-ef79-495f-92b2-3908e818035d executed on JobScheduler
+D/WM-GreedyScheduler( 8569): Cancelling work ID d5067651-ef79-495f-92b2-3908e818035d
+D/WM-SystemJobService( 8569): onStopJob for WorkGenerationalId(workSpecId=d5067651-ef79-495f-92b2-3908e818035d, generation=0)
+D/WM-SystemJobScheduler( 8569): Scheduling work ID d5067651-ef79-495f-92b2-3908e818035dJob ID 1
+D/WM-WorkConstraintsTrack( 8569): NetworkRequestConstraintController unregister shared callback
+D/EGL_emulation( 8569): app_time_stats: avg=153.34ms min=58.60ms max=269.13ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=200.95ms min=125.03ms max=440.39ms count=5
+D/EGL_emulation( 8569): app_time_stats: avg=184.54ms min=83.78ms max=448.38ms count=6
+D/EGL_emulation( 8569): app_time_stats: avg=231.32ms min=171.60ms max=318.90ms count=5
+D/EGL_emulation( 8569): app_time_stats: avg=1405.29ms min=1405.29ms max=1405.29ms count=1
+D/EGL_emulation( 8569): app_time_stats: avg=1402.09ms min=309.23ms max=2494.96ms count=2
+D/EGL_emulation( 8569): app_time_stats: avg=968.09ms min=195.16ms max=2450.93ms count=3
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.goldprices.today>
+D/EGL_emulation( 8569): app_time_stats: avg=165.90ms min=76.24ms max=234.66ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=167.79ms min=52.57ms max=454.88ms count=7
+E/FrameTracker( 8569): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.goldprices.today>
+D/EGL_emulation( 8569): app_time_stats: avg=128.21ms min=116.18ms max=195.33ms count=8
+D/EGL_emulation( 8569): app_time_stats: avg=116.35ms min=108.97ms max=126.79ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=544.60ms min=53.17ms max=4229.46ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=543.86ms min=61.36ms max=4214.13ms count=9
+I/flutter ( 8569): GOLD_ALERTS: 1:false:371.0865111567428,2:true:null
+D/EGL_emulation( 8569): app_time_stats: avg=140.08ms min=111.96ms max=302.31ms count=8
+I/oldprices.today( 8569): Background young concurrent copying GC freed 39607(2149KB) AllocSpace objects, 53(6980KB) LOS objects, 48% free, 10056KB/19MB, paused 81us,79us total 228.017ms
+D/EGL_emulation( 8569): app_time_stats: avg=368.90ms min=102.22ms max=887.38ms count=3
+D/EGL_emulation( 8569): app_time_stats: avg=116.73ms min=113.01ms max=118.12ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=116.35ms min=111.93ms max=121.01ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=116.52ms min=110.61ms max=125.63ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=455.23ms min=50.80ms max=4177.23ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=455.19ms min=66.88ms max=4138.77ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=159.80ms min=114.71ms max=280.12ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=120.35ms min=56.10ms max=192.58ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=116.22ms min=113.69ms max=118.66ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=116.88ms min=111.03ms max=121.94ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=116.27ms min=113.78ms max=122.58ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=498.44ms min=43.05ms max=4149.03ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=498.12ms min=61.24ms max=4134.23ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=157.96ms min=116.68ms max=220.42ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=156.04ms min=114.88ms max=379.61ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=139.08ms min=114.63ms max=317.35ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=96.88ms min=53.53ms max=125.07ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=501.68ms min=35.88ms max=4180.60ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=500.94ms min=40.88ms max=4146.71ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=277.33ms min=113.65ms max=963.80ms count=7
+E/AccessibilityBridge( 8569): Scroll index is out of bounds.
+D/EGL_emulation( 8569): app_time_stats: avg=96.03ms min=32.48ms max=126.64ms count=11
+D/EGL_emulation( 8569): app_time_stats: avg=145.40ms min=114.45ms max=319.11ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=88.61ms min=31.30ms max=120.56ms count=12
+D/EGL_emulation( 8569): app_time_stats: avg=498.08ms min=50.30ms max=4208.79ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=498.14ms min=62.51ms max=4170.47ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=157.73ms min=114.83ms max=302.84ms count=7
+E/AccessibilityBridge( 8569): Scroll index is out of bounds.
+D/EGL_emulation( 8569): app_time_stats: avg=108.34ms min=79.96ms max=123.01ms count=10
+D/EGL_emulation( 8569): app_time_stats: avg=261.78ms min=81.71ms max=1488.56ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=181.93ms min=110.00ms max=576.22ms count=7
+D/EGL_emulation( 8569): app_time_stats: avg=119.52ms min=111.38ms max=142.78ms count=9
+D/EGL_emulation( 8569): app_time_stats: avg=2287.15ms min=2287.15ms max=2287.15ms count=1
+I/flutter ( 8569): 01:59 +1: (tearDownAll)
+I/flutter ( 8569): 02:00 +2: All tests passed!
+All tests passed.
