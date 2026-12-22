@@ -179,7 +179,7 @@ const _texts = <String, Map<String, String>>{
         '• سعر الذهب والفضة: gold-api.com (واحتياطياً Swissquote)\n• أسعار صرف العملات: open.er-api.com (ExchangeRate-API)\n• السجل اليومي للرسم البياني: سجل يومي مفتوح لسعر الجرام وأسعار الصرف.',
     'note_title': 'تنبيه مهم',
     'privacy_title': 'الخصوصية',
-    'privacy_body': 'لا نجمع أي بيانات شخصية. اختيار الدولة والتنبيهات تُحفظ على جهازك فقط، والتطبيق يتصل بالإنترنت لجلب الأسعار فقط.',
+    'privacy_body': 'اختيار الدولة والتنبيهات تُحفظ على جهازك فقط ولا نجمعها. يتصل التطبيق بالإنترنت لجلب الأسعار وعرض إعلانات Google.',
     'zakat_title': 'الزكاة',
     'zakat_about':
         'حاسبة الزكاة تتيح حساب النصاب على 85 جراماً من الذهب الخالص (عيار 24) أو 85 جراماً من عيار 21 كما تعتمده دار الإفتاء المصرية، ونسبة الزكاة 2.5% إذا حال الحول. للحالات الخاصة (الحلي المستعمل، الديون…) يُرجى سؤال أهل العلم.',
@@ -329,7 +329,7 @@ const _texts = <String, Map<String, String>>{
         '• Gold and silver: gold-api.com (Swissquote as backup)\n• Exchange rates: open.er-api.com (ExchangeRate-API)\n• Daily history for the chart: an open daily record of the gram price and exchange rates.',
     'note_title': 'Important',
     'privacy_title': 'Privacy',
-    'privacy_body': 'We collect no personal data. Your country and alerts stay on your device; the app goes online only to fetch prices.',
+    'privacy_body': 'Your country and alerts stay on your device; we do not collect them. The app goes online to fetch prices and to show Google ads.',
     'zakat_title': 'Zakat',
     'zakat_about':
         'The zakat calculator lets you set the nisab at 85 g of pure (24K) gold or 85 g of 21K as adopted by Egypt\'s Dar al-Ifta, with zakat at 2.5% once a lunar year has passed. For special cases (worn jewellery, debts…) please ask a scholar.',
