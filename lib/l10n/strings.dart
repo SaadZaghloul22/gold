@@ -170,7 +170,7 @@ const _texts = <String, Map<String, String>>{
     'restart': 'إعادة التشغيل',
     // about
     'about': 'عن التطبيق',
-    'version_line': 'الإصدار {v} — بدون إعلانات وبدون تسجيل.',
+    'version_line': 'الإصدار {v} — مجاني مع إعلانات، وبدون تسجيل.',
     'how_title': 'كيف تُحسب الأسعار؟',
     'how_body':
         'نأخذ السعر العالمي لأونصة الذهب بالدولار (السبوت) ونقسمه على 31.1035 جرام، ثم نحوّله لعملة دولتك بالسعر الرسمي الثابت (مثل 3.75 ريال سعودي و3.6725 درهم إماراتي) أو بسعر الصرف اليومي للعملات غير المربوطة بالدولار. سعر العيار = سعر عيار 24 × (العيار ÷ 24)؛ فعيار 21 = 87.5% من عيار 24.',
@@ -320,7 +320,7 @@ const _texts = <String, Map<String, String>>{
     'update_ready': 'A new update has been downloaded',
     'restart': 'Restart',
     'about': 'About',
-    'version_line': 'Version {v} — no ads, no sign-up.',
+    'version_line': 'Version {v} — free with ads, no sign-up.',
     'how_title': 'How are prices calculated?',
     'how_body':
         'We take the world price of an ounce of gold in US dollars (spot), divide it by 31.1035 grams, then convert it to your currency at the official fixed rate (such as 3.75 SAR and 3.6725 AED) or the daily exchange rate for floating currencies. Karat price = 24K price × (karat ÷ 24); so 21K = 87.5% of 24K.',

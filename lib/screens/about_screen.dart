@@ -4,7 +4,7 @@ import '../l10n/strings.dart';
 import '../widgets/common.dart';
 import '../ads/ads.dart';
 
-const appVersion = '1.2.1';
+const appVersion = '1.2.2';
 
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
