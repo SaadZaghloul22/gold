@@ -1,0 +1,27 @@
+{
+ "asma": {
+  "release": "1.0.1 (2)",
+  "ar": "إصلاح: التذكير اليومي باسم من أسماء الله الحسنى ما كانش بيشتغل. لو جربته قبل كده، فعّله تاني من الإعدادات.",
+  "en-US": "Fixed: the daily name reminder did not work. If you tried it before, please turn it on again in Settings."
+ },
+ "zakat": {
+  "release": "1.0.1 (2)",
+  "ar": "إصلاح: التذكير بموعد الزكاة ما كانش بيشتغل. لو جربته قبل كده، فعّله تاني من الإعدادات.",
+  "en-US": "Fixed: the zakat date reminder did not work. If you tried it before, please turn it on again in Settings."
+ },
+ "jobs": {
+  "release": "1.3.2 (6)",
+  "ar": "إصلاح: إشعارات الوظائف الجديدة ما كانتش بتوصل.",
+  "en-US": "Fixed: notifications about new jobs were not arriving."
+ },
+ "qudrat": {
+  "release": "1.2.2 (5)",
+  "ar": "إصلاح: تذكير التدريب اليومي ما كانش بيشتغل. لو جربته قبل كده، فعّله تاني من الإعدادات.",
+  "en-US": "Fixed: the daily practice reminder did not work. If you tried it before, please turn it on again in Settings."
+ },
+ "fx": {
+  "release": "1.2.3 (6)",
+  "ar": "إصلاح: تنبيهات سعر العملة ما كانتش بتوصل.",
+  "en-US": "Fixed: exchange rate alerts were not arriving."
+ }
+}
