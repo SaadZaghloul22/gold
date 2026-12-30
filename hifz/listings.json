@@ -1,0 +1,16 @@
+{
+ "hifz": {
+  "ar": {
+   "title": "راجع حفظك: تسميع القرآن",
+   "short": "سمّع القرآن بصوتك، والتطبيق يتابعك كلمة كلمة ويدلّك على ما نسيت.",
+   "full": "اختر آيات، واضغط ابدأ، وسمّع من حفظك. الآيات مخفية، وكل كلمة تظهر بعد أن تقولها. وفي النهاية ترى ما نسيته وما بدّلته.\n\nكيف يساعدك\n• يتابع تلاوتك كلمة كلمة وأنت تقرأ\n• يعلّم على الكلمات التي نسيتها، أو قلت مكانها كلمة أخرى، أو غيّرت فيها حرفًا\n• يفهم لو كررت آية أو رجعت لتصحّح نفسك، ولا يحسبها خطأ\n• زر «لمّح لي» يكشف لك الكلمة التالية إذا توقفت\n\nالمراجعة\n• بعد كل تسميع يحدد التطبيق موعد مراجعة كل آية: التي أخطأت فيها ترجع غدًا، والتي أتقنتها تبتعد\n• صفحة «أخطائي» تجمع الكلمات التي تقف عندها، وتختفي بعد أن تقولها صحيحة في يومين مختلفين\n• تذكير يومي اختياري بعدد الآيات التي عليك\n\nالمصحف كاملًا: 114 سورة و30 جزءًا، بالرسم العثماني من مشروع تنزيل، برواية حفص عن عاصم.\n\nصوتك لك\n• الصوت يُحلَّل على هاتفك، ولا يُسجّل ولا يُرسل إلى أي جهة\n• يعمل من غير إنترنت بعد أول مرة\n• من غير حساب ومن غير إعلانات\n\nقبل أن تبدأ\n• ينزّل التطبيق ملف السمع مرة واحدة (84 ميجابايت)، ويُفضّل أن تكون على واي فاي\n• يراجع التطبيق الكلمات والحروف، ولا يراجع التشكيل ولا أحكام التجويد\n• قد يخطئ البرنامج في السمع. اضغط على الكلمة وقل له إنك قلتها صحيحة، والمرجع دائمًا هو المصحف وشيخك\n\nنموذج السمع: Tilawi، مبني على نموذج من NVIDIA، بترخيص CC BY 4.0.",
+   "notes": "أول إصدار: سمّع القرآن بصوتك، واعرف ما نسيت، وراجع كل يوم ما عليك."
+  },
+  "en": {
+   "title": "Quran Recall: Recite & Check",
+   "short": "Recite the Quran from memory. The app follows you and shows what you missed.",
+   "full": "Choose your verses, tap start and recite from memory. The verses stay hidden, and each word appears once you say it. At the end you see what you missed and what you changed.\n\nHow it helps\n• Follows your recitation word by word as you read\n• Marks words you skipped, words you replaced, and words where one letter changed\n• Understands when you repeat a verse or go back to correct yourself, and does not count it against you\n• Tap \"Hint\" to reveal the next word when you are stuck\n\nReview\n• After each recitation the app plans when to review every verse: one you slipped on comes back tomorrow, one you know well moves further away\n• \"My slips\" collects the words you stop at. They leave once you say them right on two different days\n• An optional daily reminder tells you how many verses are due\n\nThe whole Quran: 114 surahs and 30 juz, in the Uthmani script from the Tanzil Project, Hafs reading.\n\nYour voice stays yours\n• The sound is analysed on your phone. It is not recorded and not sent anywhere\n• Works without internet after the first time\n• No account and no ads\n\nBefore you start\n• The app downloads its listening file once (84 MB). Wi-Fi is best\n• It checks words and letters. It does not check vowel marks or tajweed\n• It can mishear you. Tap the word and tell it you said it right. Your mushaf and your teacher always come first\n\nListening model: Tilawi, built on a model from NVIDIA, CC BY 4.0.",
+   "notes": "First release: recite the Quran from memory, see what you missed, and review a little every day."
+  }
+ }
+}
